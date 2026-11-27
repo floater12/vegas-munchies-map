@@ -1,14 +1,14 @@
 ---
 layout: area
 title: "Open at 2 AM"
-description: "Every late-night food spot and CCB-licensed dispensary on this directory whose official hours say it is open 24 hours or past 2 AM, grouped by area. Last verified 2026-11-12."
+description: "Every late-night food spot and CCB-licensed dispensary on this directory whose official hours say it is open 24 hours or past 2 AM, grouped by area. Food rows re-checked 2026-11-26. Dispensary and lounge rows last verified 2026-11-12."
 nav_title: "Open at 2 AM"
 header_role: topic
 ---
 
 # Open at 2 AM
 
-**Last verified:** 2026-11-12 (America/Los_Angeles, PST)
+**Last verified:** late-night food rows 2026-11-26; dispensary and lounge rows 2026-11-12 (America/Los_Angeles, PST)
 
 Every late-night food spot and CCB-licensed dispensary on this directory whose official hours say it is open 24 hours or past 2 AM, grouped by area.
 
@@ -27,7 +27,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** South Point
   - **Hours, as published:** Daily, 24 hours (Thanksgiving Nov 26 and Christmas Dec 24–25 are 11am–10pm)
   - **Source:** [Coronado Cafe](https://southpointcasino.com/dining/coronado-cafe)
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -41,9 +41,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   <summary>Details &amp; sources</summary>
   
   - **Area:** Strip-adjacent
-  - **Hours, as published:** Thursday–Sunday, open 24 hours (Monday–Wednesday, 7am–2am, last seating at 1:15am)
+  - **Hours, as published:** Thursday–Sunday, open 24 hours (Monday–Wednesday, 7am–2am, last seating at 1:15am). The homepage does not post separate Thanksgiving hours
   - **Source:** [Peppermill](https://www.peppermilllasvegas.com/)
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -51,15 +51,15 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 <article class="listing">
   <h3>The Brass Fork at Palace Station</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">24 hours, 7 days a week</p>
+  <p class="listing-hours">24 hours, 7 days a week. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
   <p class="listing-where">2411 W Sahara Ave</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Area:** West Valley (Palace Station, near the Strip and Downtown)
-  - **Hours, as published:** 24 hours, 7 days a week
-  - **Source:** [The Brass Fork](https://palacestation.com/eat-and-drink/the-brass-fork/)
-  - **Checked on 2026-11-12**
+  - **Hours, as published:** 24 hours, 7 days a week. Palace Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is also available
+  - **Source:** [The Brass Fork](https://palacestation.com/eat-and-drink/the-brass-fork/), [Palace Station Thanksgiving](https://palacestation.com/thanksgiving/)
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -73,9 +73,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   <summary>Details &amp; sources</summary>
   
   - **Area:** West Valley (Red Rock)
-  - **Hours, as published:** Open 24 Hours
+  - **Hours, as published:** Open 24 Hours. Red Rock's Thanksgiving menus page does not list Lucky Penny hours
   - **Source:** [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/)
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -89,9 +89,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   <summary>Details &amp; sources</summary>
   
   - **Area:** West Valley (Durango)
-  - **Hours, as published:** Open 24/7; late night listed as 11 PM–7 AM
+  - **Hours, as published:** Open 24/7; late night listed as 11 PM–7 AM. The page now lists all five Late Night Savings items, including the $5.99 cheeseburger. No separate Durango Thanksgiving hours page was available
   - **Source:** [The George](https://durangoresort.com/eat-and-drink/the-george/)
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -99,15 +99,15 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 <article class="listing">
   <h3>Game On at Boulder Station</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">Open 24 Hours / 7 Days a Week</p>
+  <p class="listing-hours">Open 24 Hours / 7 Days a Week. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
   <p class="listing-where">4111 Boulder Highway</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Area:** West Valley (Boulder Station)
-  - **Hours, as published:** Open 24 Hours / 7 Days a Week
-  - **Source:** [Game On](https://boulderstation.com/eat-and-drink/game-on/)
-  - **Checked on 2026-11-12**
+  - **Hours, as published:** Open 24 Hours / 7 Days a Week. Boulder Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is also available. The Game On page lists all five Late Night Savings items, including the $5.99 cheeseburger
+  - **Source:** [Game On](https://boulderstation.com/eat-and-drink/game-on/), [Boulder Station Thanksgiving](https://boulderstation.com/thanksgiving/)
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -115,15 +115,15 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 <article class="listing">
   <h3>The Brass Fork at Sunset Station</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">24 Hours, limited menu served during select times</p>
+  <p class="listing-hours">24 Hours, limited menu served during select times. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
   <p class="listing-where">1301 W Sunset Rd</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Area:** Henderson
-  - **Hours, as published:** 24 Hours, limited menu served during select times
-  - **Source:** [The Brass Fork](https://sunsetstation.com/eat-and-drink/the-brass-fork/)
-  - **Checked on 2026-11-12**
+  - **Hours, as published:** 24 Hours, limited menu served during select times. Sunset Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is also available
+  - **Source:** [The Brass Fork](https://sunsetstation.com/eat-and-drink/the-brass-fork/), [Sunset Station Thanksgiving](https://sunsetstation.com/thanksgiving/)
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -137,9 +137,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   <summary>Details &amp; sources</summary>
   
   - **Area:** Henderson
-  - **Hours, as published:** Dining "Open 24/7"
+  - **Hours, as published:** Dining "Open 24/7." The same page lists a Thanksgiving special for Thursday, November 26, 11 AM–11 PM (roasted turkey entrée and pumpkin pie, $16). It also lists all five Late Night Savings items, including the $5.99 cheeseburger
   - **Source:** [Wildfire Boulder](https://wildfiregaming.com/wildfires/wildfire-boulder/)
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -147,17 +147,17 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 <article class="listing">
   <h3>Earl Grey Cafe at The Resort at Summerlin</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">24 hours, 7 days a week</p>
+  <p class="listing-hours">24 hours, 7 days a week. Thanksgiving dinner, Thursday, November 26: 11 am–9 pm, $31.99</p>
   <p class="listing-deal">$5.99 with a Rampart Rewards card, midnight–5 AM ($11.99 without)</p>
   <p class="listing-where">221 North Rampart Blvd</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Area:** Summerlin
-  - **Hours, as published:** 24 hours, 7 days a week
-  - **Late-night deal:** the Late Night Menu Specials card linked from the cafe page lists four plates at $5.99 with a Rampart Rewards card ($11.99 without), served nightly from midnight to 5 AM. Details are on the [under-$10 deals page](late-night-deals-under-10.md)
-  - **Source:** [Earl Grey Cafe](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/) and the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf)
-  - **Checked on 2026-11-19**
+  - **Hours, as published:** 24 hours, 7 days a week. The cafe page also says dine-in and take-out are available, and lists Thanksgiving dinner on Thursday, November 26, 11 am–9 pm, for $31.99
+  - **Late-night deal:** the Late Night Menu Specials card linked from the cafe page lists four plates at $5.99 with a Rampart Rewards card ($11.99 without), served nightly from midnight to 5 AM. A separate Late Night Menu says it is available 11 PM–5 AM. Details are on the [under-$10 deals page](late-night-deals-under-10.md)
+  - **Source:** [Earl Grey Cafe](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/), the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf), and the [Late Night Menu](https://theresortatsummerlin.com/wp-content/uploads/2026/09/407635-Earl-Grey-Cafe-Late-Night-Cards.pdf)
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -173,7 +173,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** Summerlin
   - **Hours, as published:** "All Locations Are Open 24/7!"
   - **Source:** [Distill locations](https://www.distillbar.com/locations)
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -192,7 +192,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** Strip-adjacent
   - **Hours, as published:** Monday–Wednesday, 12:00 PM–2:00 AM; Thursday–Friday, 12:00 PM–3:00 AM; Saturday, 9:45 AM–3:00 AM; Sunday, 9:45 AM–2:00 AM. "late-night steak & eggs special Starting at 10PM $8.99"
   - **Source:** [PUB 365](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/)
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -500,11 +500,11 @@ This page is part of a Las Vegas munchies map. It is for adults 21 and older. It
 
 ## How to use this page
 
-Each row below carries the hours exactly as the business's own official page published them on 2026-11-12, and a link to that page. "Open 24 hours" means the page says so. "Until 3:00 AM" or "until 2:00 AM" means the page gives a closing time; a place that closes at 2:00 AM is not open at 2:00 AM, so those are listed separately. Hours change, and holiday hours can differ (Coronado Cafe, for example, lists shorter hours on Thanksgiving and Christmas). Re-check the official page before you go. Every dispensary is on the [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) fetched 2026-11-12 (marked "Current as of 10/02/2026"), and every address and license number is on that area's page.
+Food rows below carry the hours from each business's own official page on 2026-11-26. Dispensary and lounge rows still carry the hours published on 2026-11-12. "Open 24 hours" means the page says so. "Until 3:00 AM" or "until 2:00 AM" means the page gives a closing time; a place that closes at 2:00 AM is not open at 2:00 AM, so those are listed separately. Hours change, and holiday hours can differ. Coronado Cafe, Game On, and the Brass Fork at Palace Station and Sunset Station list shorter hours on Thanksgiving, November 26. Re-check the official page before you go. Every dispensary is on the [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) fetched 2026-11-12 (marked "Current as of 10/02/2026"), and every address and license number is on that area's page.
 
 Do not consume cannabis at a restaurant, in a casino, in a hotel, in a parking lot, or in a car. A 24-hour drive-thru or curbside window is for buying, not for using.
 
-The four Station Casinos cafes (Palace Station, Red Rock, Durango, Boulder Station) and the two Henderson ones publish Late Night Savings plates. Game On, The George, and Wildfire Boulder list the 11 PM–6 AM items and do not list the $5.99 cheeseburger on their own pages. The program page still names them for the full list. Terms are on the [under-$10 deals page](late-night-deals-under-10.md). Coronado's graveyard menu, midnight to 6am, $2.95–$6.95, and Earl Grey Cafe's midnight–5 AM card specials are there too.
+The four Station Casinos cafes (Palace Station, Red Rock, Durango, Boulder Station) and the two Henderson ones publish Late Night Savings plates. Game On, The George, and Wildfire Boulder now list all five items, including the $5.99 cheeseburger. Terms are on the [under-$10 deals page](late-night-deals-under-10.md). Coronado's graveyard menu, midnight to 6am, $2.95–$6.95, and Earl Grey Cafe's midnight–5 AM card specials are there too.
 
 Henderson: none of the Henderson stores with official hours posted close later than 1 AM (Wallflower Inspirada is the latest, 7:00 AM–1:00 AM). Wallflower's Blue Diamond store has a 24-hour drive-thru; see the next table.
 
@@ -531,7 +531,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 
 ## Sources checked this day
 
-All sources are linked in the tables above, each fetched 2026-11-12. Also: [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) (current as of 10/02/2026), [CCB Laws & Regulations](https://ccb.nv.gov/laws-regulations/), and [NRS Chapter 678D](https://www.leg.state.nv.us/NRS/NRS-678D.html). The per-area pages list the addresses, license numbers, and drive times for every row.
+Food sources in the tables above were fetched 2026-11-26. Dispensary and lounge sources were fetched 2026-11-12. Also: [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) (current as of 10/02/2026), [CCB Laws & Regulations](https://ccb.nv.gov/laws-regulations/), and [NRS Chapter 678D](https://www.leg.state.nv.us/NRS/NRS-678D.html). The per-area pages list the addresses, license numbers, and drive times for every row.
 
 ## Disclosure
 

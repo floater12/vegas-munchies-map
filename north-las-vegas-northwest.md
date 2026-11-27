@@ -19,14 +19,14 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 <article class="listing">
   <h3>The Brass Fork at Santa Fe Station</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">"24 hours"; "Open 24 hours a day, 7 days a week!"; Late Night Menu 11 PM – 6 AM</p>
+  <p class="listing-hours">"24 hours"; "Open 24 hours a day, 7 days a week!"; Late Night Menu 11 PM – 6 AM. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
   <p class="listing-deal">Cheeseburger Special $5.99, available 24/7; Pancakes $3.99, 11 PM – 6 AM every day; Deuces Wild $4.99, 11 PM – 6 AM every day; Steak &amp; Eggs $9.99, 11 PM – 6 AM every day; Biscuits &amp; Gravy $4.99, 11 PM – 6 AM every day</p>
   <p class="listing-where">4949 N Rancho Dr, Las Vegas, NV 89130</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
 
   - **Address:** 4949 N Rancho Dr, Las Vegas, NV 89130, as published in the footer of The Brass Fork's official page
-  - **Hours, as published:** "24 hours"; "Open 24 hours a day, 7 days a week!"; Late Night Menu 11 PM – 6 AM
+  - **Hours, as published:** "24 hours"; "Open 24 hours a day, 7 days a week!"; Late Night Menu 11 PM – 6 AM. Santa Fe Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is available
   - **Phone published on the same page:** 702.515.4387 (casino: (702) 658-4900)
   - **Late-night deal (Late Night Savings, as published on the same page):**
     - Cheeseburger Special $5.99, available 24/7
@@ -35,31 +35,31 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
     - Steak & Eggs $9.99, 11 PM – 6 AM every day
     - Biscuits & Gravy $4.99, 11 PM – 6 AM every day
   - **Terms, as published:** "Prices valid with Boarding Pass, dine in only. Tax and gratuity not included. Not valid on holidays or special events. Management reserves all rights."
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
 
-  **Source:** [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/), fetched 2026-11-12.
+  **Sources:** [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/) and [Santa Fe Station Thanksgiving](https://santafestation.com/thanksgiving/), both fetched 2026-11-26.
 
   </details>
 </article>
 
-**Also open late at Santa Fe Station,** per the official [Quick Eats page](https://santafestation.com/eat-and-drink/quick-eats/) fetched 2026-11-12: Wing Stop, daily 10 AM – 1 AM; Fatburger, Sunday – Thursday 10 AM – 11:45 PM and Friday & Saturday 10 AM – 1:45 AM; Capriotti's, Monday – Thursday 8 AM – 11 PM, Friday & Saturday 8 AM – 1 AM, Sunday 8 AM – 8 PM. Keglers Grill in the bowling center lists 9 AM – Midnight Sunday – Thursday and 9 AM – 1 AM Friday & Saturday on its [official page](https://santafestation.com/eat-and-drink/keglers-grill/). Checked on 2026-11-12.
+**Also open late at Santa Fe Station,** per the official [Quick Eats page](https://santafestation.com/eat-and-drink/quick-eats/) fetched 2026-11-26: Wing Stop, daily 10 AM – 1 AM; Fatburger, Sunday – Thursday 10 AM – 11:45 PM and Friday & Saturday 10 AM – 1:45 AM; Capriotti's, Monday – Thursday 8 AM – 11 PM, Friday & Saturday 8 AM – 1 AM, Sunday 8 AM – 8 PM. Keglers Grill in the bowling center lists 9 AM – Midnight Sunday – Thursday and 9 AM – 1 AM Friday & Saturday on its [official page](https://santafestation.com/eat-and-drink/keglers-grill/). Checked on 2026-11-26.
 
 <article class="listing">
   <h3>Victory's Cafe at Cannery Casino Hotel</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
   <p class="listing-hours">Monday – Sunday, 24 Hours; Late Night Menu Hours Monday – Sunday, 11:00pm – 7:00am</p>
-  <p class="listing-deal">"Graveyard Greats &amp; Late-Night Eats," "Available Daily 9:00pm - 6:00am." The offer page lists Steak &amp; Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99. Disclaimer, as published: "Dine in only. Management reserves all rights."</p>
+  <p class="listing-deal">"Graveyard Greats &amp; Late-Night Eats." The offer page lists Steak &amp; Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99. The offer page text shows no time window or other terms, so none are listed here.</p>
   <p class="listing-where">2121 East Craig Road, North Las Vegas, NV 89030</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
 
   - **Address:** 2121 East Craig Road, North Las Vegas, NV 89030, as published in the footer of Cannery's official Victory's Cafe page
   - **Hours, as published:** Monday – Sunday, 24 Hours; Late Night Menu Hours Monday – Sunday, 11:00pm – 7:00am
-  - **Late-night deal, as published:** "Graveyard Greats & Late-Night Eats," "Available Daily 9:00pm - 6:00am." The offer page lists Steak & Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99. Disclaimer, as published: "Dine in only. Management reserves all rights."
+  - **Late-night deal, as published:** "Graveyard Greats & Late-Night Eats." The offer page lists Steak & Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99. The offer page text shows no time window or other terms, so none are listed here. The $5.99 pancakes are also on the [under-$10 deals page](late-night-deals-under-10.md)
   - **Phone published on the same page:** 702-507-5700 (casino)
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
 
-  **Sources:** [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and the [Graveyard Greats & Late-Night Eats offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn), both fetched 2026-11-12.
+  **Sources:** [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and the [Graveyard Greats & Late-Night Eats offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn), both fetched 2026-11-26.
 
   </details>
 </article>
@@ -364,9 +364,9 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 ## Sources checked this day
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-12; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use designation, delivery flags; confirmation that tribal establishments are omitted and that no lounge is in this area
-- [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/) — hours, late-night menu hours, address, phone, Late Night Savings list and terms
-- [Santa Fe Station Quick Eats](https://santafestation.com/eat-and-drink/quick-eats/) and [Keglers Grill](https://santafestation.com/eat-and-drink/keglers-grill/) — hours
-- [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and [Graveyard Greats & Late-Night Eats](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn) — hours, late-night menu hours, offer window, prices, disclaimer, address
+- [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/) and [Santa Fe Station Thanksgiving](https://santafestation.com/thanksgiving/) — hours, late-night menu hours, address, phone, Late Night Savings list and terms, Thanksgiving hours, fetched 2026-11-26
+- [Santa Fe Station Quick Eats](https://santafestation.com/eat-and-drink/quick-eats/) and [Keglers Grill](https://santafestation.com/eat-and-drink/keglers-grill/) — hours, fetched 2026-11-26
+- [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and [Graveyard Greats & Late-Night Eats](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn) — hours, late-night menu hours, prices, address, fetched 2026-11-26. The offer page text does not show a time window or other terms
 - [Cannery Sports Bar & Grill](https://cannery.boydgaming.com/dine/cannery-sports-barandgrill-cn) — hours
 - [Render Modern Kitchen](https://aliante.boydgaming.com/dine/render-modern-kitchen-al) and [Aliante Dine](https://aliante.boydgaming.com/dine) — hours, address, restaurant list
 - [Jerry's Nugget Dine](https://www.jerrysnugget.com/dine.html) and [Wildfire Rancho](https://wildfiregaming.com/wildfires/wildfire-rancho/) — checked; not listed (see Dropped)

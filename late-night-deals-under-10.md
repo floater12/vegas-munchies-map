@@ -1,16 +1,16 @@
 ---
 layout: area
 title: "Late-night munchie deals under $10"
-description: "Officially priced late-night plates under $10, including Coronado Cafe, Station Casinos and Wildfire Late Night Savings, PUB 365, and Earl Grey Cafe. Last verified 2026-11-19."
+description: "Officially priced late-night plates under $10, including Coronado Cafe, Station Casinos and Wildfire Late Night Savings, PUB 365, Earl Grey Cafe, and Victory's Cafe pancakes. Last verified 2026-11-26."
 nav_title: "Under $10"
 header_role: topic
 ---
 
 # Late-night munchie deals under $10
 
-**Last verified:** 2026-11-19 (America/Los_Angeles, PST)
+**Last verified:** 2026-11-26 (America/Los_Angeles, PST)
 
-A cross-valley list of officially priced late-night plates under $10, including South Point's Coronado Cafe graveyard menu, Station Casinos and Wildfire Late Night Savings, PUB 365's late-night steak and eggs, and Earl Grey Cafe's midnight specials.
+A cross-valley list of officially priced late-night plates under $10, including South Point's Coronado Cafe graveyard menu, Station Casinos and Wildfire Late Night Savings, PUB 365's late-night steak and eggs, Earl Grey Cafe's midnight specials, and Victory's Cafe all-you-can-eat pancakes.
 
 Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 
@@ -34,14 +34,14 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Option #1:** "Old Vegas" Style Bay Shrimp Cocktail $2.95 (Bay Shrimp, Shredded Lettuce and Cocktail Sauce); Two Buttermilk Biscuits and Country Gravy $4.45
   - **Option #2,** with "Only one of the below items may be ordered per guest": Two Eggs with Bacon or Sausage $4.95 (with hash browns and toast); Pancake Sandwich $4.95 (two buttermilk pancakes with ham and fried egg); Ham Steak and Eggs $5.45; Cheeseburger $5.45 (1/2 lb. burger with French fries); Steak and Eggs $6.95 (7oz. New York strip, two eggs, hash browns and toast)
   - **Phone published on the cafe page:** Hotel (702) 796-7111
-  - **Checked on 2026-11-19**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
 
 The cafe page still says six entrees in that $2.95–$6.95 range. The Late Night Specials menu linked from the same page lists the seven items above, all inside that range. This page lists the menu items and does not drop any of them to force a count of six. Older South Point PDFs were not used.
 
-**Sources:** [Coronado Cafe official page](https://southpointcasino.com/dining/coronado-cafe) and [Late Night Specials menu](https://southpointcasino.com/menu/coronado-cafe-late-night), both fetched 2026-11-19.
+**Sources:** [Coronado Cafe official page](https://southpointcasino.com/dining/coronado-cafe) and [Late Night Specials menu](https://southpointcasino.com/menu/coronado-cafe-late-night), both fetched 2026-11-26.
 
 ## Station Casinos Late Night Savings
 
@@ -124,7 +124,7 @@ The cafe page still says six entrees in that $2.95–$6.95 range. The Late Night
   - **Address / listing text:** 11011 W Charleston Boulevard, Las Vegas, NV 89135. Open 24 hours, per the Lucky Penny page (the page also reprints the Late Night Savings list and Boarding Pass terms). Phone on the property footer: (702) 797-7777
   - **Hours, as published:** 11011 W Charleston Boulevard, Las Vegas, NV 89135. Open 24 hours, per the Lucky Penny page (the page also reprints the Late Night Savings list and Boarding Pass terms). Phone on the property footer: (702) 797-7777
   - **Source:** [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/)
-  - **Checked on 2026-11-19**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -132,16 +132,16 @@ The cafe page still says six entrees in that $2.95–$6.95 range. The Late Night
 <article class="listing">
   <h3>The Brass Fork, Palace Station</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">24 hours, 7 days a week</p>
+  <p class="listing-hours">24 hours, 7 days a week. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
   <p class="listing-deal">Late Night Savings</p>
   <p class="listing-where">2411 W Sahara Ave, Las Vegas, NV 89102</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Address / listing text:** 2411 W Sahara Ave, Las Vegas, NV 89102. 24 hours, 7 days a week, per The Brass Fork page (the page also reprints the Late Night Savings list and terms). Phone on that page: 702.367.2411
-  - **Hours, as published:** 2411 W Sahara Ave, Las Vegas, NV 89102. 24 hours, 7 days a week, per The Brass Fork page (the page also reprints the Late Night Savings list and terms). Phone on that page: 702.367.2411
-  - **Source:** [The Brass Fork](https://palacestation.com/eat-and-drink/the-brass-fork/)
-  - **Checked on 2026-11-19**
+  - **Hours, as published:** 24 hours, 7 days a week. Palace Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is also available
+  - **Source:** [The Brass Fork](https://palacestation.com/eat-and-drink/the-brass-fork/), [Palace Station Thanksgiving](https://palacestation.com/thanksgiving/)
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -149,17 +149,17 @@ The cafe page still says six entrees in that $2.95–$6.95 range. The Late Night
 <article class="listing">
   <h3>Game On, Boulder Station</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">Open 24 hours / 7 days a week</p>
-  <p class="listing-deal">Late Night Savings. The restaurant page lists the four 11 PM–6 AM items. It does not list the $5.99 cheeseburger</p>
+  <p class="listing-hours">Open 24 hours / 7 days a week. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
+  <p class="listing-deal">Late Night Savings, all five items, including the $5.99 cheeseburger</p>
   <p class="listing-where">4111 Boulder Highway, Las Vegas, NV 89121</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
-  - **Address / listing text:** Open 24 hours / 7 days a week, phone 702.432.7777. Property address from the Station Casinos property map: 4111 Boulder Highway, Las Vegas, NV 89121
-  - **Hours, as published:** Open 24 hours / 7 days a week
-  - **On the Game On page today:** pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM, plus the Boarding Pass terms. The $5.99 cheeseburger is not on this page. The Station program page still names Game On for the full list, including that cheeseburger
-  - **Source:** [Game On](https://boulderstation.com/eat-and-drink/game-on/), [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), [Station property map](https://www.stationcasinos.com/property-map/)
-  - **Checked on 2026-11-19**
+  - **Address / listing text:** Open 24 hours / 7 days a week, phone 702.432.7777. The Game On page footer prints 4111 Boulder Highway, Las Vegas, NV 89121
+  - **Hours, as published:** Open 24 hours / 7 days a week. Boulder Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is also available
+  - **On the Game On page today:** cheeseburger special $5.99, available 24/7; pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM, plus the Boarding Pass terms
+  - **Source:** [Game On](https://boulderstation.com/eat-and-drink/game-on/), [Boulder Station Thanksgiving](https://boulderstation.com/thanksgiving/), [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/)
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -168,16 +168,16 @@ The cafe page still says six entrees in that $2.95–$6.95 range. The Late Night
   <h3>The George, Durango Casino &amp; Resort</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
   <p class="listing-hours">Open 24/7; late night listed as 11 PM–7 AM</p>
-  <p class="listing-deal">Late Night Savings. The restaurant page lists the four 11 PM–6 AM items. It does not list the $5.99 cheeseburger</p>
-  <p class="listing-where">6915 S. Durango Dr., Las Vegas, NV 89148</p>
+  <p class="listing-deal">Late Night Savings, all five items, including the $5.99 cheeseburger</p>
+  <p class="listing-where">6915 S. Durango Dr., Las Vegas, NV 89113</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
-  - **Address / listing text:** Open 24/7, with late-night service listed as 11 PM–7 AM. Property address from the Station property map: 6915 S. Durango Dr., Las Vegas, NV 89148. Phone on The George page: 702.567.7855
-  - **Hours, as published:** Open 24/7; Monday–Friday and Saturday–Sunday late night 11 PM–7 AM
-  - **On The George page today:** pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM, plus the Boarding Pass terms. The $5.99 cheeseburger is not on this page. The Station program page still names The George for the full list, including that cheeseburger
-  - **Source:** [The George](https://durangoresort.com/eat-and-drink/the-george/), [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), [Station property map](https://www.stationcasinos.com/property-map/)
-  - **Checked on 2026-11-19**
+  - **Address / listing text:** Open 24/7, with late-night service listed as 11 PM–7 AM. Address printed in The George page footer: 6915 S. Durango Dr., Las Vegas, NV 89113. Phone on The George page: 702.567.7855
+  - **Hours, as published:** Open 24/7; Monday–Friday and Saturday–Sunday late night 11 PM–7 AM. No separate Durango Thanksgiving hours page was available today, so none are listed
+  - **On The George page today:** cheeseburger special $5.99, available 24/7; pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM, plus the Boarding Pass terms
+  - **Source:** [The George](https://durangoresort.com/eat-and-drink/the-george/), [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/)
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -191,10 +191,10 @@ The cafe page still says six entrees in that $2.95–$6.95 range. The Late Night
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
-  - **Address / listing text:** Address from the Station property map fetched 2026-11-12: 4500 E Sunset Road Suite 30, Henderson, NV 89014, phone (702) 458-2739. Named on both the Station and Wildfire Late Night Savings pages fetched 2026-11-19. Cafe operating hours were not confirmed from an official hours page today, so only the promotion's own 24/7 cheeseburger and 11 PM–6 AM windows are used
+  - **Address / listing text:** Address from the Station property map fetched 2026-11-12: 4500 E Sunset Road Suite 30, Henderson, NV 89014, phone (702) 458-2739. Named on both the Station and Wildfire Late Night Savings pages fetched 2026-11-26. Cafe operating hours were not confirmed from an official hours page today, so only the promotion's own 24/7 cheeseburger and 11 PM–6 AM windows are used
   - **Hours, as published:** Promotion windows only. Cafe operating hours were not confirmed today
   - **Source:** [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), [Wildfire Late Night Savings](https://wildfiregaming.com/dining-promotions/late-night-savings/), [Station property map](https://www.stationcasinos.com/property-map/)
-  - **Checked on 2026-11-19**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
@@ -203,18 +203,20 @@ The cafe page still says six entrees in that $2.95–$6.95 range. The Late Night
   <h3>Wild Grill (all Wild Grill locations)</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
   <p class="listing-hours">Named on the program pages as all Wild Grill locations. Wildfire Boulder dining is open 24/7</p>
-  <p class="listing-deal">Late Night Savings. Wildfire Boulder's own page lists the four 11 PM–6 AM items and does not list the $5.99 cheeseburger</p>
+  <p class="listing-deal">Late Night Savings, all five items, including the $5.99 cheeseburger. The hours box still says dining is open 24/7</p>
   <p class="listing-where">Program name, all Wild Grill locations</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
-  - **Address / listing text:** Named on the Station program page and on Wildfire Gaming's Late Night Savings page as "all Wild Grill locations." Individual Wild Grill operating hours, and one address for every Wild Grill, were not all confirmed. This listing uses the program name. Wildfire Boulder's own page, fetched 2026-11-19, reprints the four 11 PM–6 AM items and does not reprint the $5.99 cheeseburger. The program page still includes that cheeseburger for all Wild Grill locations
-  - **Hours, as published:** Program name only, except Wildfire Boulder, whose page lists dining open 24/7
+  - **Address / listing text:** Named on the Station program page and on Wildfire Gaming's Late Night Savings page as "all Wild Grill locations." Individual Wild Grill operating hours, and one address for every Wild Grill, were not all confirmed. This listing uses the program name. Wildfire Boulder's own page, fetched 2026-11-26, reprints all five items, including the $5.99 cheeseburger, and its hours box says dining is open 24/7. The same page lists a Thanksgiving special for Thursday, November 26, 11 AM–11 PM: roasted turkey with green bean casserole, traditional stuffing, sugar baked yams, gravy, and cranberry sauce, plus pumpkin pie, $16
+  - **Hours, as published:** Program name only, except Wildfire Boulder, whose hours box lists dining open 24/7
   - **Source:** [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), [Wildfire Late Night Savings](https://wildfiregaming.com/dining-promotions/late-night-savings/), [Wildfire Boulder](https://wildfiregaming.com/wildfires/wildfire-boulder/)
-  - **Checked on 2026-11-19**
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
+
+**Thanksgiving hours posted for Thursday, November 26, 2026.** Late Night Savings terms still say the prices are not valid on holidays or special events. These property pages also post shorter cafe hours that day, and each says a full menu is available: [Game On](https://boulderstation.com/thanksgiving/), 11 AM–10 PM; [The Brass Fork at Palace Station](https://palacestation.com/thanksgiving/), 11 AM–10 PM; [The Brass Fork at Sunset Station](https://sunsetstation.com/thanksgiving/), 11 AM–10 PM; [The Brass Fork at Santa Fe Station](https://santafestation.com/thanksgiving/), 11 AM–10 PM. Lucky Penny's own page still says open 24 hours, and Red Rock's Thanksgiving menus page does not list Lucky Penny hours. The George's page still says open 24/7, and no Durango Thanksgiving hours page was available.
 
 ## PUB 365 late-night steak and eggs — $8.99
 
@@ -232,21 +234,21 @@ The cafe page still says six entrees in that $2.95–$6.95 range. The Late Night
   - **Hours, as published on that page:** Monday–Wednesday, 12:00 PM–2:00 AM; Thursday–Friday, 12:00 PM–3:00 AM; Saturday, 9:45 AM–3:00 AM; Sunday, 9:45 AM–2:00 AM
   - **Deal, as published:** "late-night steak & eggs special Starting at 10PM $8.99"
   - **Phone published on the same page:** (702) 944-5084
-  - **Checked on 2026-11-19**
+  - **Checked on 2026-11-26**
 
   </details>
 </article>
 
-**Source:** [PUB 365 page on tuscanylv.com](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/), fetched 2026-11-19.
+**Source:** [PUB 365 page on tuscanylv.com](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/), fetched 2026-11-26.
 
-A separate pub365lv.com hours list, compared on 2026-11-12, disagreed with Tuscany's hours. It was not re-fetched on 2026-11-19. Those conflicting hours were not used.
+A separate pub365lv.com hours list, compared on 2026-11-12, disagreed with Tuscany's hours. It was not re-fetched on 2026-11-26. Those conflicting hours were not used.
 
 ## Earl Grey Cafe late-night specials — $5.99 with a Rampart Rewards card
 
 <article class="listing">
   <h3>Earl Grey Cafe at The Resort at Summerlin</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">Cafe open 24 hours, 7 days a week. Specials served nightly from midnight to 5 AM</p>
+  <p class="listing-hours">Cafe open 24 hours, 7 days a week. Specials served nightly from midnight to 5 AM. The cafe page also lists Thanksgiving dinner on Thursday, November 26, 11 am–9 pm, $31.99</p>
   <p class="listing-deal">$5.99 with a Rampart Rewards card; $11.99 without. Two Egg Omlelet, Cheese Quesadilla, Two Eggs Any Style, or Cheeseburger</p>
   <p class="listing-where">221 North Rampart Blvd</p>
   <details class="sources" markdown="1">
@@ -254,18 +256,42 @@ A separate pub365lv.com hours list, compared on 2026-11-12, disagreed with Tusca
 
   - **Place:** Earl Grey Cafe at The Resort at Summerlin
   - **Address:** 221 North Rampart Blvd, as published on the cafe page. That page does not print a city or ZIP
-  - **Hours, as published on the cafe page:** 24 hours, 7 days a week
+  - **Hours, as published on the cafe page:** 24 hours, 7 days a week. The same page says "Dine-in & Take-out available" and lists "Thanksgiving Dinner Thursday | November 26 | 11 am - 9 pm | $31.99"
   - **Phone published on the cafe page:** 1-702-507-5966
   - **Deal, as published on the Late Night Menu Specials card linked from the cafe page:** "SERVED NIGHTLY FROM MIDNIGHT - 5AM." Items: Two Egg Omlelet (breakfast potatoes, toast); Cheese Quesadilla (sour cream, salsa); Two Eggs Any Style (bacon or sausage, breakfast potatoes, toast); Cheeseburger (1/3 lb. Angus beef patty, cheese, fries)
   - **Price and terms, as published on that card:** "$5.99 with Rampart Rewards card, $11.99 without. Must present Rampart Rewards card. One meal per guest. Dine-in only. May not be combined with any other offers or discounts. Management reserves all rights."
-  - **Checked on 2026-11-19**
+  - **Separate Late Night Menu linked from the same page:** "AVAILABLE 11PM-5AM." That menu lists regular late-night prices, not the $5.99 card. It also says "To-go orders, add $2.50 per entrée." Those regular prices are not copied here
+  - **Checked on 2026-11-26**
   
   </details>
 </article>
 
-The $5.99 price is the card price. Without the card the same card lists $11.99, which is over $10.
+The $5.99 price is the card price. Without the card the same card lists $11.99, which is over $10. The cafe page's general "Dine-in & Take-out available" line does not change the card's dine-in-only term.
 
-**Sources:** [Earl Grey Cafe](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/) and the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf) linked from that page, both fetched 2026-11-19.
+**Sources:** [Earl Grey Cafe](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/), the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf), and the [Late Night Menu](https://theresortatsummerlin.com/wp-content/uploads/2026/09/407635-Earl-Grey-Cafe-Late-Night-Cards.pdf), all fetched 2026-11-26.
+
+## Victory's Cafe — all-you-can-eat pancakes, $5.99
+
+<article class="listing">
+  <h3>Victory's Cafe at Cannery Casino Hotel</h3>
+  <p class="listing-type"><span class="badge badge-food">Food</span></p>
+  <p class="listing-hours">Monday – Sunday, 24 hours. Late-night menu hours Monday – Sunday, 11:00pm – 7:00am</p>
+  <p class="listing-deal">All-you-can-eat pancakes $5.99 on the Graveyard Greats &amp; Late-Night Eats offer. The same offer lists steak and eggs at $12.99, which is over $10 and is not listed as a plate on this page</p>
+  <p class="listing-where">2121 East Craig Road, North Las Vegas, NV 89030</p>
+  <details class="sources" markdown="1">
+  <summary>Details &amp; sources</summary>
+
+  - **Place:** Victory's Cafe at Cannery Casino Hotel
+  - **Address:** 2121 East Craig Road, North Las Vegas, NV 89030, as published on the cafe page
+  - **Hours, as published on the cafe page:** Monday – Sunday, 24 hours. Late Night Menu Hours Monday – Sunday, 11:00pm – 7:00am
+  - **Offer, as published:** "Graveyard Greats & Late-Night Eats." The offer page lists Steak & Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99. That page's text shows no time window and no other terms, so none are listed here
+  - **Phone published on the cafe page:** 702-507-5700
+  - **Checked on 2026-11-26**
+
+  </details>
+</article>
+
+**Sources:** [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and the [Graveyard Greats & Late-Night Eats offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn), both fetched 2026-11-26.
 
 <p class="disclosure">No affiliate links on this page. No Google Ads or Amazon on cannabis content.</p>
 
@@ -276,15 +302,15 @@ This page is part of a Las Vegas munchies map. It is for adults 21 and older. It
 
 ## How to use this page
 
-Every price and every time window below comes from an official restaurant, casino, or dining-promotion page fetched 2026-11-19. If a popular late-night plate could not be confirmed on a current official page, it is not listed. Re-check the official page before you go — these are promotions, and several of them exclude holidays and special events.
+Every price and every time window below comes from an official restaurant, casino, or dining-promotion page fetched 2026-11-26. If a popular late-night plate could not be confirmed on a current official page, it is not listed. Re-check the official page before you go — these are promotions, and several of them exclude holidays and special events.
 
 This is a food page. It does not pair each cafe with a dispensary. For licensed shops near South Point, mid-Strip, or downtown, use the [South Point](south-point-area.md), [Strip-adjacent](strip-adjacent.md), and [Downtown / Fremont](downtown-fremont.md) pages.
 
-Official program page: [Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), fetched 2026-11-19. The same five items and terms appear on Lucky Penny, The Brass Fork at Palace Station, and The Brass Fork at Sunset Station. Game On, The George, and Wildfire Boulder reprint the four 11 PM–6 AM items and do not reprint the $5.99 cheeseburger. The Station and Wildfire program pages still name those venues for the full list, including the cheeseburger. Wildfire's page says the specials are "At Barley's Cafe and all Wild Grill locations."
+Official program page: [Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), fetched 2026-11-26. The same five items and terms appear on Lucky Penny, The Brass Fork at Palace Station, The Brass Fork at Sunset Station, The Brass Fork at Santa Fe Station, Game On, The George, and Wildfire Boulder. Wildfire's page says the specials are "At Barley's Cafe and all Wild Grill locations."
 
-**Terms, as published on that page and on the restaurant pages:** "Prices valid with Boarding Pass, dine in only. Tax and gratuity not included. Not valid on holidays or special events. Management reserves all rights." Checked on 2026-11-19.
+**Terms, as published on that page and on the restaurant pages:** "Prices valid with Boarding Pass, dine in only. Tax and gratuity not included. Not valid on holidays or special events. Management reserves all rights." Checked on 2026-11-26.
 
-The Station program page names these venues: Lucky Penny, Brass Fork, Game On, The George, Wild Grill, and Barley's. Lucky Penny and the Brass Fork pages still list all five items. Game On's and The George's own pages, re-checked 2026-11-19, list the four 11 PM–6 AM items and do not list the 24/7 cheeseburger.
+The Station program page names these venues: Lucky Penny, Brass Fork, Game On, The George, Wild Grill, and Barley's. The restaurant pages re-checked 2026-11-26 list all five items.
 
 The official page does not say whether a Boarding Pass or other card is required, and it does not say whether tax or gratuity is included. The special is listed as starting at 10 PM; this page does not invent an end time beyond the restaurant hours above.
 
@@ -303,9 +329,11 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 - **Older South Point graveyard PDFs under a `/2015/01/` path.** The current Late Night Specials menu on southpointcasino.com was used instead. Those older PDFs were not used.
 - **Social-media prices** for South Point or New York-New York steak and eggs, or any other plate not priced on a current official page.
 - **Peppermill entrée prices**, including a May 2024 menu PDF. The official homepage fetched today lists hours and Reverse Happy Hour (drinks and half-off select appetizers) but no current entrée prices under $10. Peppermill hours are on the Strip-adjacent and Downtown pages, not here as a priced deal.
-- **El Cortez late-night or overnight menus, Binion's menus, and Planet 13 By The Slice prices.** No current official menu was confirmed on 2026-11-19, so they stay off this page.
-- **Barley's Cafe daily operating hours**, and a complete street-address list for every Wild Grill. The promotion itself is official. Wildfire's eat-and-drink page fetched 2026-11-19 still lists Valley View at both 3045 and 3330 S Valley View Blvd, so no single address was chosen.
-- **Wildfire's $2.99 shrimp cocktail and $1.99 Cuervo margaritas**, listed on the eat-and-drink page fetched 2026-11-19. The margaritas are described as available all day. Neither item is labeled a late-night special, so both stay off this list.
+- **El Cortez late-night or overnight menus, Binion's menus, and Planet 13 By The Slice prices.** No current official menu was confirmed on 2026-11-19. Those pages were not re-checked on 2026-11-26, so they stay off this page.
+- **Barley's Cafe daily operating hours**, and a complete street-address list for every Wild Grill. The promotion itself is official. Wildfire's eat-and-drink page fetched 2026-11-26 still lists Valley View at both 3045 and 3330 S Valley View Blvd, so no single address was chosen.
+- **Wildfire's $2.99 shrimp cocktail and $1.99 Cuervo margaritas**, listed on the eat-and-drink page fetched 2026-11-26. The margaritas are described as available all day. Neither item is labeled a late-night special, so both stay off this list.
+- **Victory's Cafe steak and eggs at $12.99.** The offer page lists it next to the $5.99 pancakes. It is over $10, so it is not a plate on this page. It remains on the [North Las Vegas page](north-las-vegas-northwest.md).
+- **Arizona Charlie's Boulder Denny's and Render Modern Kitchen.** Their official pages could not be read on 2026-11-26. The listings already on the East Las Vegas and North Las Vegas pages were left unchanged.
 - **Google Maps distances and traffic-adjusted times.** Not used.
 
 ## Sources checked this day
@@ -315,15 +343,17 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 - [Station Casinos Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/) — item names, descriptions, prices, time windows, named venues, Boarding Pass / dine-in / tax / holiday terms
 - [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/) — 24-hour hours, Red Rock address, all five specials and terms
 - [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/) — 24-hour hours, Palace Station address, all five specials and terms
-- [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/) — 24-hour hours, all five specials and terms
-- [Game On](https://boulderstation.com/eat-and-drink/game-on/) — 24-hour hours; four 11 PM–6 AM items and terms; no cheeseburger on this page
-- [The George](https://durangoresort.com/eat-and-drink/the-george/) — 24/7 hours, late-night service window; four 11 PM–6 AM items and terms; no cheeseburger on this page
-- [Station Casinos property map](https://www.stationcasinos.com/property-map/) — addresses used from the 2026-11-12 fetch; not re-fetched 2026-11-19
+- [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/) and [Sunset Station Thanksgiving](https://sunsetstation.com/thanksgiving/) — 24-hour hours, all five specials and terms; Thanksgiving, November 26, 11 AM–10 PM
+- [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/) and [Santa Fe Station Thanksgiving](https://santafestation.com/thanksgiving/) — 24-hour hours, all five specials and terms; Thanksgiving, November 26, 11 AM–10 PM
+- [Game On](https://boulderstation.com/eat-and-drink/game-on/) and [Boulder Station Thanksgiving](https://boulderstation.com/thanksgiving/) — 24-hour hours; all five items and terms; Thanksgiving, November 26, 11 AM–10 PM
+- [The George](https://durangoresort.com/eat-and-drink/the-george/) — 24/7 hours, late-night service window, all five items and terms; footer address 6915 S. Durango Dr., Las Vegas, NV 89113
+- [Station Casinos property map](https://www.stationcasinos.com/property-map/) — Barley's address used from the 2026-11-12 fetch; not re-fetched 2026-11-26
 - [Wildfire Late Night Savings](https://wildfiregaming.com/dining-promotions/late-night-savings/) — same five prices and terms at Barley's Cafe and all Wild Grill locations
-- [Wildfire Boulder](https://wildfiregaming.com/wildfires/wildfire-boulder/) — dining open 24/7; four 11 PM–6 AM items; no cheeseburger on this page
+- [Wildfire Boulder](https://wildfiregaming.com/wildfires/wildfire-boulder/) — dining open 24/7; all five items; Thanksgiving special $16, November 26, 11 AM–11 PM
 - [Wildfire Eat and Drink](https://wildfiregaming.com/eat-and-drink/) — Valley View is still listed at two street numbers; shrimp cocktail and margarita prices are not labeled late-night specials
 - [PUB 365 at Tuscany](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/) — address, hours, $8.99 steak-and-eggs special starting at 10 PM, phone
-- [Earl Grey Cafe](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/) and the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf) — 24-hour hours, midnight–5 AM specials, $5.99 with a Rampart Rewards card and $11.99 without
+- [Earl Grey Cafe](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/), the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf), and the [Late Night Menu](https://theresortatsummerlin.com/wp-content/uploads/2026/09/407635-Earl-Grey-Cafe-Late-Night-Cards.pdf) — 24-hour hours, dine-in and take-out, Thanksgiving dinner, midnight–5 AM specials, and an 11 PM–5 AM late-night menu
+- [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and the [Graveyard Greats offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn) — 24-hour hours, late-night menu hours, $5.99 pancakes, $12.99 steak and eggs
 - [Peppermill homepage](https://www.peppermilllasvegas.com/) — fetched; no current entrée prices, so no Peppermill deal is listed
 - [CCB Laws & Regulations](https://ccb.nv.gov/laws-regulations/) and [NRS Chapter 678D](https://www.leg.state.nv.us/NRS/NRS-678D.html) — legal box
 

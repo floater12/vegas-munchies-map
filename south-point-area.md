@@ -32,13 +32,13 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Late Night Specials menu linked from that page:** "Served Midnight to 6am for Guests 21 and Older. No Substitutions." Option #1: shrimp cocktail $2.95 and biscuits and country gravy $4.45. Option #2, one item per guest: two eggs with bacon or sausage $4.95; pancake sandwich $4.95; ham steak and eggs $5.45; cheeseburger $5.45; steak and eggs $6.95
   - **Also on the cafe page, not treated as graveyard specials:** the Chinese kitchen is listed as 11am until midnight; house specials listed are Roast Prime Rib of Beef for $23.95 and a 16oz. Porterhouse Steak for $25.95
   - **Phone published on the cafe page:** Hotel (702) 796-7111 (the page does not label a separate cafe-only number)
-  - **Checked on 2026-11-19**
+  - **Checked on 2026-11-26**
   
   The full item list is on the [under-$10 deals page](late-night-deals-under-10.md). The cafe page says six entrees. The linked menu lists seven items, all inside the $2.95–$6.95 range.
   
-  **Sources:** [Coronado Cafe official page](https://southpointcasino.com/dining/coronado-cafe) and [Late Night Specials menu](https://southpointcasino.com/menu/coronado-cafe-late-night), both fetched 2026-11-19.
+  **Sources:** [Coronado Cafe official page](https://southpointcasino.com/dining/coronado-cafe) and [Late Night Specials menu](https://southpointcasino.com/menu/coronado-cafe-late-night), both fetched 2026-11-26.
   
-  No other late-night restaurant in this area is listed below. Silverton Casino Hotel is a short drive away (see distances). Its late-night menu was not confirmed on 2026-11-11 and was not re-checked on 2026-11-19, so there is no Silverton food listing on this page.
+  No other late-night restaurant in this area is listed below. Silverton Casino Hotel is a short drive away (see distances). Its late-night menu was not confirmed on 2026-11-11 and was not re-checked on 2026-11-26, so there is no Silverton food listing on this page.
   
   </details>
 </article>
@@ -212,7 +212,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 ## Dropped (could not verify this day)
 
 - **Older South Point graveyard PDFs under a `/2015/01/` path.** The current Late Night Specials menu was used instead. Those older PDFs were not used.
-- **Social-media prices for South Point steak and eggs.** The Late Night Specials menu fetched 2026-11-19 lists steak and eggs at $6.95. Social posts were not used.
+- **Social-media prices for South Point steak and eggs.** The Late Night Specials menu fetched 2026-11-26 lists steak and eggs at $6.95. Social posts were not used.
 - **Silverton late-night food prices and hours.** Silverton is 3.3 miles / about 6 minutes from South Point by the same Census + OSRM method (3333 Blue Diamond Rd, Las Vegas, NV 89139). A fetch of https://silvertoncasino.com/late-night-food-in-las-vegas/ failed with HTTP 504 on 2026-11-11, and no other official Silverton hours or late-night specials page was successfully confirmed today. No Silverton food listing.
 - **Station Casinos late-night specials** (Lucky Penny, Brass Fork, and the rest). Those official deals were confirmed on 2026-11-11, but the cafes are not in this South Point cluster, so they are held for the West Valley / Station Casinos page.
 - **Nevada Made Marijuana at 1675 E Cactus Ave** (CCB license 78183023264727429508). The store is on the CCB list, but the Census Geocoder would not match "1675 E Cactus Ave." Queries returned "1675 W CACTUS, LAS VEGAS, NV, 89123." Because East vs West could not be reconciled, the shop is not given a distance and is not in the table above.
@@ -225,7 +225,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 ## Sources checked this day
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-11; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use status, delivery flags; confirmation that tribal establishments are omitted; lounge addresses used only to confirm none sit in this cluster
-- [Coronado Cafe official page](https://southpointcasino.com/dining/coronado-cafe) and [Late Night Specials menu](https://southpointcasino.com/menu/coronado-cafe-late-night) — address, 24-hour and holiday hours, dress code, graveyard items and the midnight–6am / 21+ rule, Chinese-kitchen hours, house-special prices, hotel phone, fetched 2026-11-19
+- [Coronado Cafe official page](https://southpointcasino.com/dining/coronado-cafe) and [Late Night Specials menu](https://southpointcasino.com/menu/coronado-cafe-late-night) — address, 24-hour and holiday hours, dress code, graveyard items and the midnight–6am / 21+ rule, Chinese-kitchen hours, house-special prices, hotel phone, fetched 2026-11-26
 - [Thrive Southern Highlands page](https://thrivenevada.com/southern-highlands-weed-dispensary-menu/) and [Thrive Get in Touch](https://thrivenevada.com/get-in-touch/) — 24/7 hours, address, phone (702) 330-0039
 - [The Source locations](https://www.thesourcenv.com/locations/) — Henderson–Eastern hours Mon–Sun 8AM–11PM, address, phone (702) 708-2222
 - [Deep Roots Harvest Blue Diamond](https://www.deeprootsharvest.com/locations/las-vegas-blue-diamond/) — store hours Mon–Sun 7AM–12AM; delivery and curbside hours Mon–Sun 8AM–10PM; address

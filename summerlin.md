@@ -99,21 +99,21 @@ A note on Nevada Made delivery: Nevada Made's Charleston page says this store do
 <article class="listing">
   <h3>Earl Grey Cafe at The Resort at Summerlin</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">24 hours, 7 days a week. Specials nightly, midnight–5 AM</p>
+  <p class="listing-hours">24 hours, 7 days a week. Specials nightly, midnight–5 AM. Thanksgiving dinner, Thursday, November 26: 11 am–9 pm, $31.99</p>
   <p class="listing-deal">$5.99 with a Rampart Rewards card; $11.99 without. Midnight–5 AM</p>
   <p class="listing-where">221 North Rampart Blvd</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Address:** 221 North Rampart Blvd, as published on the resort's official page (the page does not print a city or ZIP; the Census Geocoder matched it as 221 N Rampart Blvd, Las Vegas, NV 89145)
-  - **Hours, as published:** 24 hours, 7 days a week
+  - **Hours, as published:** 24 hours, 7 days a week. The page says "Dine-in & Take-out available" and lists Thanksgiving dinner on Thursday, November 26, 11 am–9 pm, for $31.99
   - **Phone published on the same page:** 1-702-507-5966
-  - **Late-night deal, as published on the Late Night Menu Specials card linked from the cafe page:** served nightly from midnight to 5 AM. Two Egg Omlelet, Cheese Quesadilla, Two Eggs Any Style, or Cheeseburger. "$5.99 with Rampart Rewards card, $11.99 without. Must present Rampart Rewards card. One meal per guest. Dine-in only."
-  - **Checked on 2026-11-19**
+  - **Late-night deal, as published on the Late Night Menu Specials card linked from the cafe page:** served nightly from midnight to 5 AM. Two Egg Omlelet, Cheese Quesadilla, Two Eggs Any Style, or Cheeseburger. "$5.99 with Rampart Rewards card, $11.99 without. Must present Rampart Rewards card. One meal per guest. Dine-in only." A separate Late Night Menu linked from the cafe page says "AVAILABLE 11PM-5AM" and lists regular menu prices
+  - **Checked on 2026-11-26**
 
-  The item list and terms are on the [under-$10 deals page](late-night-deals-under-10.md). The cafe page fetched today does not say "dine-in and take-out" as a general hours line. The specials card says the $5.99 offer is dine-in only.
+  The item list and terms are on the [under-$10 deals page](late-night-deals-under-10.md). The specials card says the $5.99 offer is dine-in only.
   
-  **Sources:** [Earl Grey Cafe official page](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/) and the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf), both fetched 2026-11-19.
+  **Sources:** [Earl Grey Cafe official page](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/), the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf), and the [Late Night Menu](https://theresortatsummerlin.com/wp-content/uploads/2026/09/407635-Earl-Grey-Cafe-Late-Night-Cards.pdf), all fetched 2026-11-26.
   
   </details>
 </article>
@@ -130,9 +130,9 @@ A note on Nevada Made delivery: Nevada Made's Charleston page says this store do
   - **Hours, as published:** "All Locations Are Open 24/7!" The home page says the neighborhood spot has "hand-crafted food" and is "ready to serve you 24/7"
   - **Phone published on the same page:** 702-534-1400
   - **Prices:** none fetched, so none listed. Distill's home page calls it a "neighborhood hangout" with a VIP gaming club. It is not a cannabis lounge, and the official pages fetched today do not state its age policy
-  - **Checked on 2026-11-12**
+  - **Checked on 2026-11-26**
   
-  **Sources:** [Distill locations](https://www.distillbar.com/locations) and [Distill home page](https://www.distillbar.com/), both fetched 2026-11-12.
+  **Sources:** [Distill locations](https://www.distillbar.com/locations) and [Distill home page](https://www.distillbar.com/), both fetched 2026-11-26.
   
   </details>
 </article>
@@ -182,8 +182,8 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 - [Nevada Made Marijuana Charleston](https://nevadamademarijuana.com/charleston/) — 24-hour hours, address, phone, Summerlin wording, no-delivery and cash-only notes
 - [Green Dispensary Rainbow](https://greennv.com/locations/rainbow), [Green Dispensary Hualapai](https://greennv.com/locations/hualapai), and [Green locations](https://greennv.com/locations) — hours, addresses, phone, service areas
 - [Beyond/Hello Sahara](https://beyond-hello.com/nevada-dispensaries/las-vegas-sahara/) — hours, address, phone, areas served
-- [Earl Grey Cafe](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/) and the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf) — hours, address, phone, midnight–5 AM specials, fetched 2026-11-19
-- [Distill locations](https://www.distillbar.com/locations) and [Distill home page](https://www.distillbar.com/) — 24/7 wording, address, phone
+- [Earl Grey Cafe](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/), the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf), and the [Late Night Menu](https://theresortatsummerlin.com/wp-content/uploads/2026/09/407635-Earl-Grey-Cafe-Late-Night-Cards.pdf) — hours, address, phone, Thanksgiving dinner, midnight–5 AM specials, fetched 2026-11-26
+- [Distill locations](https://www.distillbar.com/locations) and [Distill home page](https://www.distillbar.com/) — 24/7 hours, Summerlin address, phone, fetched 2026-11-26
 - [Boyd Gaming Du-Par's release](https://media.boydgaming.com/11-10-25-DuparsOpening) — fetched; no 24-hour claim
 - [Station Casinos property map](https://www.stationcasinos.com/property-map/) — Red Rock address used for the one Red Rock distance
 - [CCB Laws & Regulations](https://ccb.nv.gov/laws-regulations/) and [NRS Chapter 678D](https://www.leg.state.nv.us/NRS/NRS-678D.html) — legal box
