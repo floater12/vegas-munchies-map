@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "West Valley / Station Casinos pairing"
-description: "Station Casinos' 24-hour late-night cafes at Red Rock, Palace Station, Durango, and Boulder Station, paired with CCB-licensed dispensaries near each property. Last verified 2026-11-12."
+description: "Station Casinos' 24-hour late-night cafes at Red Rock, Palace Station, Durango, and Boulder Station, paired with CCB-licensed dispensaries near each property. Dispensary rows last verified 2026-11-12. Late-night cafes re-checked 2026-12-03."
 nav_title: "West Valley"
 kicker: "Station Casinos"
 ---
@@ -16,7 +16,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 
 ## Late Night Savings (all four cafes)
 
-**Late Night Savings, as published on the Station program page and the restaurant pages fetched 2026-11-26:**
+**Late Night Savings, as published on the Station program page and the restaurant pages fetched 2026-12-03:**
 
 <article class="listing">
   <h3>Cheeseburger Special, available 24/7</h3>
@@ -84,7 +84,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   <h3>Lucky Penny</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
   <p class="listing-hours">Open 24 Hours</p>
-  <p class="listing-deal">Late Night Savings, above. Red Rock's Thanksgiving menus page does not list Lucky Penny hours</p>
+  <p class="listing-deal">Late Night Savings, above. The Lucky Penny page lists open 24 hours and does not list a holiday exception</p>
   <p class="listing-where">11011 W Charleston Boulevard, Las Vegas, NV 89135</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
@@ -93,9 +93,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** Open 24 Hours
   - **Phone published on the same page:** Parties of 10+ 702.797.7525; resort (702) 797-7777
   - **Late-night deal:** Late Night Savings, above
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
   
-  **Source:** [Lucky Penny official page](https://redrockresort.com/eat-and-drink/lucky-penny/), fetched 2026-11-26.
+  **Source:** [Lucky Penny official page](https://redrockresort.com/eat-and-drink/lucky-penny/), fetched 2026-12-03.
   
   Closest CCB-licensed store: Nevada Made Marijuana at 7650 W Charleston Blvd, 4.3 miles, about 8 minutes from Red Rock. Its hours and details are on the [Summerlin page](summerlin.md).
   
@@ -107,19 +107,19 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 <article class="listing">
   <h3>The Brass Fork</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">24 hours, 7 days a week. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
+  <p class="listing-hours">24 hours, 7 days a week</p>
   <p class="listing-deal">Late Night Savings, above</p>
   <p class="listing-where">2411 W Sahara Ave, Las Vegas, NV 89102</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Address:** 2411 W Sahara Ave, Las Vegas, NV 89102, as published in the footer of The Brass Fork's official page
-  - **Hours, as published:** 24 hours, 7 days a week. Palace Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is also available
+  - **Hours, as published:** 24 hours, 7 days a week. The restaurant page does not list a holiday hours exception
   - **Phone published on the same page:** 702.367.2411
   - **Late-night deal:** Late Night Savings, above
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
   
-  **Sources:** [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/) and [Palace Station Thanksgiving](https://palacestation.com/thanksgiving/), both fetched 2026-11-26.
+  **Sources:** [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-03.
   
   </details>
 </article>
@@ -136,12 +136,12 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   <summary>Details &amp; sources</summary>
   
   - **Address:** 6915 S. Durango Dr., Las Vegas, NV 89113, printed in The George page footer
-  - **Hours, as published:** Open 24/7; Monday–Friday and Saturday–Sunday late night listed as 11 PM–7 AM. No separate Durango Thanksgiving hours page was available today
+  - **Hours, as published:** Open 24/7; Monday–Friday and Saturday–Sunday late night listed as 11 PM–7 AM. The page does not list a holiday hours exception
   - **Phone published on the same page:** 702.567.7855
   - **Late-night deal:** The George page lists the cheeseburger special at $5.99, available 24/7, plus pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
   
-  **Sources:** [The George official page](https://durangoresort.com/eat-and-drink/the-george/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-11-26.
+  **Sources:** [The George official page](https://durangoresort.com/eat-and-drink/the-george/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-03.
   
   </details>
 </article>
@@ -151,19 +151,19 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 <article class="listing">
   <h3>Game On</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">Open 24 Hours / 7 Days a Week. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
+  <p class="listing-hours">Open 24 Hours / 7 Days a Week</p>
   <p class="listing-deal">Late Night Savings, all five items, including the $5.99 cheeseburger</p>
   <p class="listing-where">4111 Boulder Highway, Las Vegas, NV 89121</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Address:** 4111 Boulder Highway, Las Vegas, NV 89121, printed in the Game On page footer
-  - **Hours, as published:** Open 24 Hours / 7 Days a Week. Boulder Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is also available
+  - **Hours, as published:** Open 24 Hours / 7 Days a Week. The restaurant page does not list a holiday hours exception
   - **Phone published on the same page:** 702.432.7777
   - **Late-night deal:** The Game On page lists the cheeseburger special at $5.99, available 24/7, plus pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
   
-  **Sources:** [Game On official page](https://boulderstation.com/eat-and-drink/game-on/), [Boulder Station Thanksgiving](https://boulderstation.com/thanksgiving/), and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), all fetched 2026-11-26. The page footer prints 4111 Boulder Highway, Las Vegas, NV 89121.
+  **Sources:** [Game On official page](https://boulderstation.com/eat-and-drink/game-on/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-03. The page footer prints 4111 Boulder Highway, Las Vegas, NV 89121.
   
   </details>
 </article>
@@ -354,8 +354,8 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 ## Sources checked this day
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-12; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use status, delivery flags
-- [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/), [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), [The George](https://durangoresort.com/eat-and-drink/the-george/), and [Game On](https://boulderstation.com/eat-and-drink/game-on/) — hours, phones, and Late Night Savings items fetched 2026-11-26. All four pages list all five items, including the $5.99 cheeseburger. Palace Station and Boulder Station Thanksgiving pages list November 26 hours of 11 AM–10 PM
-- [Station Casinos property map](https://www.stationcasinos.com/property-map/) — fetched 2026-11-12. The George and Game On addresses used above come from those restaurant-page footers on 2026-11-26
+- [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/), [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), [The George](https://durangoresort.com/eat-and-drink/the-george/), and [Game On](https://boulderstation.com/eat-and-drink/game-on/) — hours, phones, and Late Night Savings items fetched 2026-12-03. All four pages list all five items, including the $5.99 cheeseburger. Those restaurant pages do not list a holiday hours exception
+- [Station Casinos property map](https://www.stationcasinos.com/property-map/) — fetched 2026-11-12. The George and Game On addresses used above come from those restaurant-page footers on 2026-12-03
 - [Thrive Get in Touch](https://thrivenevada.com/get-in-touch/) — West Sahara hours, address, phone
 - [Silver Sage Wellness contact page](https://www.sswlv.com/contact/) — hours, address, phone
 - [Mint Cannabis Rainbow](https://mintdeals.com/rainbow-lv/) — hours, address, phone

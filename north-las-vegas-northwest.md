@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "North Las Vegas / Northwest pairing"
-description: "CCB-licensed dispensaries in North Las Vegas and the northwest valley (Centennial Hills, Decatur, Craig Road, Centennial Parkway), paired with the three official 24-hour casino kitchens found up north today: The Brass Fork at Santa Fe Station, Victory's Cafe at Cannery, and Render Modern Kitchen at Aliante. Last verified 2026-11-12."
+description: "CCB-licensed dispensaries in North Las Vegas and the northwest valley (Centennial Hills, Decatur, Craig Road, Centennial Parkway), paired with the three official 24-hour casino kitchens found up north today: The Brass Fork at Santa Fe Station, Victory's Cafe at Cannery, and Render Modern Kitchen at Aliante. Dispensary rows last verified 2026-11-12. The three casino kitchens were re-checked 2026-12-03."
 nav_title: "North Las Vegas"
 kicker: "Northwest"
 ---
@@ -19,14 +19,14 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 <article class="listing">
   <h3>The Brass Fork at Santa Fe Station</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">"24 hours"; "Open 24 hours a day, 7 days a week!"; Late Night Menu 11 PM – 6 AM. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
+  <p class="listing-hours">"24 hours"; "Open 24 hours a day, 7 days a week!"; Late Night Menu 11 PM – 6 AM</p>
   <p class="listing-deal">Cheeseburger Special $5.99, available 24/7; Pancakes $3.99, 11 PM – 6 AM every day; Deuces Wild $4.99, 11 PM – 6 AM every day; Steak &amp; Eggs $9.99, 11 PM – 6 AM every day; Biscuits &amp; Gravy $4.99, 11 PM – 6 AM every day</p>
   <p class="listing-where">4949 N Rancho Dr, Las Vegas, NV 89130</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
 
   - **Address:** 4949 N Rancho Dr, Las Vegas, NV 89130, as published in the footer of The Brass Fork's official page
-  - **Hours, as published:** "24 hours"; "Open 24 hours a day, 7 days a week!"; Late Night Menu 11 PM – 6 AM. Santa Fe Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is available
+  - **Hours, as published:** "24 hours"; "Open 24 hours a day, 7 days a week!"; Late Night Menu 11 PM – 6 AM. The restaurant page does not list a holiday hours exception
   - **Phone published on the same page:** 702.515.4387 (casino: (702) 658-4900)
   - **Late-night deal (Late Night Savings, as published on the same page):**
     - Cheeseburger Special $5.99, available 24/7
@@ -35,9 +35,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
     - Steak & Eggs $9.99, 11 PM – 6 AM every day
     - Biscuits & Gravy $4.99, 11 PM – 6 AM every day
   - **Terms, as published:** "Prices valid with Boarding Pass, dine in only. Tax and gratuity not included. Not valid on holidays or special events. Management reserves all rights."
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
 
-  **Sources:** [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/) and [Santa Fe Station Thanksgiving](https://santafestation.com/thanksgiving/), both fetched 2026-11-26.
+  **Sources:** [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-03.
 
   </details>
 </article>
@@ -48,18 +48,18 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   <h3>Victory's Cafe at Cannery Casino Hotel</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
   <p class="listing-hours">Monday – Sunday, 24 Hours; Late Night Menu Hours Monday – Sunday, 11:00pm – 7:00am</p>
-  <p class="listing-deal">"Graveyard Greats &amp; Late-Night Eats." The offer page lists Steak &amp; Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99. The offer page text shows no time window or other terms, so none are listed here.</p>
+  <p class="listing-deal">"Graveyard Greats &amp; Late-Night Eats." The cafe page says "Available Daily 9:00pm - 6:00am." The offer page lists Steak &amp; Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99, and says "Dine in only. Management reserves all rights."</p>
   <p class="listing-where">2121 East Craig Road, North Las Vegas, NV 89030</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
 
   - **Address:** 2121 East Craig Road, North Las Vegas, NV 89030, as published in the footer of Cannery's official Victory's Cafe page
   - **Hours, as published:** Monday – Sunday, 24 Hours; Late Night Menu Hours Monday – Sunday, 11:00pm – 7:00am
-  - **Late-night deal, as published:** "Graveyard Greats & Late-Night Eats." The offer page lists Steak & Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99. The offer page text shows no time window or other terms, so none are listed here. The $5.99 pancakes are also on the [under-$10 deals page](late-night-deals-under-10.md)
+  - **Late-night deal, as published:** "Graveyard Greats & Late-Night Eats." The cafe page says "Available Daily 9:00pm - 6:00am." The offer page lists Steak & Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99, and says "Dine in only. Management reserves all rights." The $5.99 pancakes are also on the [under-$10 deals page](late-night-deals-under-10.md)
   - **Phone published on the same page:** 702-507-5700 (casino)
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
 
-  **Sources:** [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and the [Graveyard Greats & Late-Night Eats offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn), both fetched 2026-11-26.
+  **Sources:** [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and the [Graveyard Greats & Late-Night Eats offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn), both fetched 2026-12-03.
 
   </details>
 </article>
@@ -74,13 +74,13 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
 
-  - **Address:** 7300 North Aliante Parkway, North Las Vegas, NV 89084, as published in the footer of Aliante's official Render page; the page places it "Near the Aliante Parkway Entrance"
-  - **Hours, as published:** Daily, 24 Hours
-  - **Late-night deal:** none published on the page fetched today, so no prices are listed
-  - **Phone published on the same page:** 702-692-7777 (casino)
-  - **Checked on 2026-11-12**
+  - **Address:** 7300 North Aliante Parkway, North Las Vegas, NV 89084, as published on this page on 2026-11-12. The page also places it "Near the Aliante Parkway Entrance"
+  - **Hours, as published:** Daily, 24 Hours, re-checked 2026-12-03
+  - **Late-night deal:** none published on the page fetched 2026-12-03, so no prices are listed
+  - **Phone published on the same page:** 702-692-7777 (casino), from the 2026-11-12 fetch
+  - **Checked on 2026-12-03**
 
-  **Source:** [Render Modern Kitchen](https://aliante.boydgaming.com/dine/render-modern-kitchen-al), fetched 2026-11-12.
+  **Source:** [Render Modern Kitchen](https://aliante.boydgaming.com/dine/render-modern-kitchen-al), hours re-checked 2026-12-03.
 
   </details>
 </article>
@@ -364,9 +364,9 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 ## Sources checked this day
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-12; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use designation, delivery flags; confirmation that tribal establishments are omitted and that no lounge is in this area
-- [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/) and [Santa Fe Station Thanksgiving](https://santafestation.com/thanksgiving/) — hours, late-night menu hours, address, phone, Late Night Savings list and terms, Thanksgiving hours, fetched 2026-11-26
+- [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/) — hours, late-night menu hours, address, phone, Late Night Savings list and terms, no holiday hours exception on the page, fetched 2026-12-03
 - [Santa Fe Station Quick Eats](https://santafestation.com/eat-and-drink/quick-eats/) and [Keglers Grill](https://santafestation.com/eat-and-drink/keglers-grill/) — hours, fetched 2026-11-26
-- [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and [Graveyard Greats & Late-Night Eats](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn) — hours, late-night menu hours, prices, address, fetched 2026-11-26. The offer page text does not show a time window or other terms
+- [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and [Graveyard Greats & Late-Night Eats](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn) — hours, late-night menu hours, graveyard offer available daily 9:00pm–6:00am, prices, dine-in term, address, fetched 2026-12-03
 - [Cannery Sports Bar & Grill](https://cannery.boydgaming.com/dine/cannery-sports-barandgrill-cn) — hours
 - [Render Modern Kitchen](https://aliante.boydgaming.com/dine/render-modern-kitchen-al) and [Aliante Dine](https://aliante.boydgaming.com/dine) — hours, address, restaurant list
 - [Jerry's Nugget Dine](https://www.jerrysnugget.com/dine.html) and [Wildfire Rancho](https://wildfiregaming.com/wildfires/wildfire-rancho/) — checked; not listed (see Dropped)

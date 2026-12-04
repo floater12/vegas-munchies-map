@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "Downtown / Fremont pairing"
-description: "The closest CCB-licensed dispensaries to downtown Las Vegas and the Fremont Street Experience. No current official late-night food prices were found on Fremont itself on 2026-11-12."
+description: "The closest CCB-licensed dispensaries to downtown Las Vegas and the Fremont Street Experience. No current official late-night food prices were found on Fremont itself on 2026-11-12. Nearby late-night food re-checked 2026-12-03."
 nav_title: "Downtown"
 kicker: "Fremont"
 ---
@@ -217,19 +217,19 @@ The closest official late-night options measured from 200 Fremont St today are o
 <article class="listing">
   <h3>The Brass Fork at Palace Station</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">24 hours, 7 days a week. Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
+  <p class="listing-hours">24 hours, 7 days a week</p>
   <p class="listing-deal">Station Casinos' Late Night Savings, with a Boarding Pass, dine-in only. Official items and terms are on the under-$10 deals page</p>
   <p class="listing-where">4.1 miles, about 8 minutes · 2411 W Sahara Ave</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Address:** 2411 W Sahara Ave, Las Vegas, NV 89102, as published in the footer of The Brass Fork's official page
-  - **Hours, as published:** 24 hours, 7 days a week. Palace Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is also available
+  - **Hours, as published:** 24 hours, 7 days a week. The restaurant page does not list a holiday hours exception
   - **Late-night deal:** Station Casinos' Late Night Savings, with a Boarding Pass, dine-in only. Official items and terms are on the [under-$10 deals page](late-night-deals-under-10.md)
   - **Drive from 200 Fremont St:** 4.1 miles, about 8 minutes
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
   
-  **Sources:** [The Brass Fork official page](https://palacestation.com/eat-and-drink/the-brass-fork/), [Palace Station Thanksgiving](https://palacestation.com/thanksgiving/), and [Station Casinos Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), all fetched 2026-11-26.
+  **Sources:** [The Brass Fork official page](https://palacestation.com/eat-and-drink/the-brass-fork/) and [Station Casinos Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-03.
   
   </details>
 </article>
@@ -244,11 +244,11 @@ The closest official late-night options measured from 200 Fremont St today are o
   
   - **Address:** 2985 Las Vegas Blvd. S, Las Vegas, NV 89109, as published on the Peppermill homepage
   - **Hours, as published:** Monday–Wednesday, 7am–2am, last seating 1:15am; Thursday–Sunday, open 24 hours
-  - **Food prices:** none listed — the homepage fetched today does not publish current entrée prices, and it does not post separate Thanksgiving hours
+  - **Food prices:** none listed — the homepage fetched today does not publish current entrée prices, and it does not post separate holiday hours
   - **Drive from 200 Fremont St:** 3.7 miles, about 10 minutes
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
   
-  **Source:** [Peppermill official homepage](https://www.peppermilllasvegas.com/), fetched 2026-11-26.
+  **Source:** [Peppermill official homepage](https://www.peppermilllasvegas.com/), fetched 2026-12-03.
   
   PUB 365's official $8.99 late-night steak and eggs, starting at 10 PM, is farther south (4.6 miles / about 12 minutes from 200 Fremont St) and is listed on the [Strip-adjacent](strip-adjacent.md) and [under-$10](late-night-deals-under-10.md) pages.
   

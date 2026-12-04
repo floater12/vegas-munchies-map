@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "Henderson / Green Valley pairing"
-description: "CCB-licensed dispensaries in and around Henderson, paired with the two official 24-hour late-night cafes found in Henderson today: The Brass Fork at Sunset Station and Wild Grill Boulder at Wildfire Boulder. Last verified 2026-11-12."
+description: "CCB-licensed dispensaries in and around Henderson, paired with the two official 24-hour late-night cafes found in Henderson today: The Brass Fork at Sunset Station and Wild Grill Boulder at Wildfire Boulder. Dispensary rows last verified 2026-11-12. Late-night cafes re-checked 2026-12-03."
 nav_title: "Henderson"
 kicker: "Henderson / Green Valley"
 ---
@@ -175,19 +175,19 @@ A note on Wallflower delivery: Wallflower's own Henderson page says delivery run
 <article class="listing">
   <h3>The Brass Fork at Sunset Station</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">"24 Hours Limited Menu Served During Select Times." Thanksgiving, Thursday, November 26, 2026: 11 AM–10 PM</p>
+  <p class="listing-hours">"24 Hours. Limited menu served during select times." Christmas special, Friday, December 25: 11 AM–10 PM</p>
   <p class="listing-deal">Station Casinos' Late Night Savings, below</p>
   <p class="listing-where">1301 W Sunset Rd, Henderson, NV 89014</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Address:** 1301 W Sunset Rd, Henderson, NV 89014, as published in the footer of The Brass Fork's official page and on the Station Casinos property map
-  - **Hours, as published:** "24 Hours Limited Menu Served During Select Times"; the page also says "Join us 24 hours a day, 7 days a week!" Sunset Station's Thanksgiving page lists Thursday, November 26, 2026, 11 AM–10 PM, and says a full menu is also available
+  - **Hours, as published:** "24 Hours Limited Menu Served During Select Times"; the page also says "Join us 24 hours a day, 7 days a week!" The page also lists a Christmas special on Friday, December 25, 11 AM–10 PM
   - **Late-night deal:** Station Casinos' Late Night Savings, below
   - **Phone published on the same page:** 702-547-7802
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
   
-  **Sources:** [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/) and [Sunset Station Thanksgiving](https://sunsetstation.com/thanksgiving/), both fetched 2026-11-26. Address also on the [Station Casinos property map](https://www.stationcasinos.com/property-map/), fetched 2026-11-12.
+  **Sources:** [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-03. Address also on the [Station Casinos property map](https://www.stationcasinos.com/property-map/), fetched 2026-11-12.
   
   </details>
 </article>
@@ -196,7 +196,7 @@ A note on Wallflower delivery: Wallflower's own Henderson page says delivery run
   <h3>Wild Grill Boulder at Wildfire Boulder</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
   <p class="listing-hours">the hours box lists Dining "Open 24/7," and the Wild Grill Boulder text says the location offers its menu "24 hours a day"</p>
-  <p class="listing-deal">All five Late Night Savings items, including the $5.99 cheeseburger. Thanksgiving special $16, November 26, 11 AM–11 PM</p>
+  <p class="listing-deal">All five Late Night Savings items, including the $5.99 cheeseburger. Christmas special, December 24 and 25, 11 AM–10 PM: glazed spiral ham $16 ($20 without a Boarding Pass)</p>
   <p class="listing-where">2000 S Boulder Hwy, Henderson, NV 89002</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
@@ -204,11 +204,11 @@ A note on Wallflower delivery: Wallflower's own Henderson page says delivery run
   - **Address:** 2000 S Boulder Hwy, Henderson, NV 89002, as published on Wildfire Boulder's official page
   - **Hours, as published:** the hours box lists Dining "Open 24/7," and the Wild Grill Boulder text says the location offers its menu "24 hours a day"
   - **Late-night deal, as published on this page:** cheeseburger special $5.99, available 24/7; pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM
-  - **Thanksgiving, as published on this page:** Thursday, November 26, 11 AM–11 PM. Roasted turkey with green bean casserole, traditional stuffing, sugar baked yams, gravy, and cranberry sauce, plus pumpkin pie, $16. The hours box still says dining is open 24/7
+  - **Christmas, as published on this page:** Thursday, December 24 and Friday, December 25, 11 AM–10 PM. Glazed spiral ham with roasted fingerling potatoes, mac and cheese, and green beans, $16 with a Boarding Pass and $20 without. Dine-in only. The hours box still says dining is open 24/7
   - **Phone published on the same page:** (702) 558-6454
-  - **Checked on 2026-11-26**
+  - **Checked on 2026-12-03**
   
-  **Sources:** [Wildfire Boulder](https://wildfiregaming.com/wildfires/wildfire-boulder/) and [Wildfire Late Night Savings](https://wildfiregaming.com/dining-promotions/late-night-savings/), both fetched 2026-11-26.
+  **Sources:** [Wildfire Boulder](https://wildfiregaming.com/wildfires/wildfire-boulder/) and [Wildfire Late Night Savings](https://wildfiregaming.com/dining-promotions/late-night-savings/), both fetched 2026-12-03.
   
   </details>
 </article>
@@ -220,7 +220,7 @@ A note on Wallflower delivery: Wallflower's own Henderson page says delivery run
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
-  **Late Night Savings, as published on the Brass Fork at Sunset Station page and on the Wildfire Boulder page fetched 2026-11-26:**
+  **Late Night Savings, as published on the Brass Fork at Sunset Station page and on the Wildfire Boulder page fetched 2026-12-03:**
   
   - Cheeseburger Special $5.99, available 24/7
   - Pancakes $3.99, 11 PM–6 AM every day
@@ -264,7 +264,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 - **Green Valley Ranch (2300 Paseo Verde Pkwy).** The official Green Valley Ranch eat-and-drink page lists a steakhouse, a sushi restaurant, and bars, but no 24-hour cafe, no late-night hours, and no late-night prices. No Green Valley Ranch food listing.
 - **Wildfire Sunset, Wildfire Lake Mead, and The Greens Gaming & Dining.** Their official pages list dining hours of 6am–11pm, which does not fit the 11 PM–6 AM Late Night Savings window the program page applies to "all Wild Grill locations." Not listed as late-night food.
 - **Wildfire Anthem.** Its official page lists dining 10am–8pm. Not listed.
-- **Barley's Casino & Brewing Company cafe.** The official Barley's page shows dining "Open 24/7," but another Wildfire-run page for the cafe shows hours that end at 9 PM or 10 PM. The sources conflict, so the cafe is not listed.
+- **Barley's Casino & Brewing Company cafe.** The property page fetched 2026-12-03 says dining is open 24/7. The cafe page on the same site lists Monday–Thursday 8 AM–9 PM, Friday 8 AM–11 PM, Saturday 7 AM–11 PM, and Sunday 7 AM–9 PM. The sources conflict, so the cafe is not listed as a late-night stop.
 - **Nevada Made Marijuana's "Henderson Dispensary."** Its site names Saint Rose Pkwy and Seven Hills, but none of the four Nevada Made addresses on the CCB list could be matched to that description from an official source today. Not listed.
 - **Any CCB-licensed consumption lounge in Henderson.** None are on the list.
 - **Tribal or unlicensed shops.** Not on the CCB list, so not listed.
@@ -279,7 +279,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 - [Green Dispensary Henderson](https://greennv.com/locations/henderson) — hours, address, phone
 - [Wallflower Henderson](https://wallflower-house.com/location/henderson/) and [Wallflower locations](https://wallflower-house.com/locations/) — hours, address, phone, delivery note
 - [RISE Henderson](https://risecannabis.com/dispensaries/nevada/henderson/) and [RISE Henderson Boulder](https://risecannabis.com/dispensaries/nevada/henderson-boulder/) — hours, addresses, phones
-- [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/) and [Sunset Station Thanksgiving](https://sunsetstation.com/thanksgiving/) — hours, address, phone, Late Night Savings list and terms, Thanksgiving hours, fetched 2026-11-26
+- [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/) — hours, address, phone, Late Night Savings list and terms, Christmas special on December 25, fetched 2026-12-03
 - [Sunset Station eat and drink](https://sunsetstation.com/eat-and-drink/) and [Green Valley Ranch eat and drink](https://greenvalleyranch.com/eat-and-drink/) — restaurant lists
 - [Station Casinos property map](https://www.stationcasinos.com/property-map/) — Sunset Station and Green Valley Ranch addresses
 - [Wildfire Boulder](https://wildfiregaming.com/wildfires/wildfire-boulder/), [Wildfire Sunset](https://wildfiregaming.com/wildfires/wildfire-sunset/), [Wildfire Lake Mead](https://wildfiregaming.com/wildfires/wildfire-lake-mead/), [The Greens](https://wildfiregaming.com/the-greens/), [Wildfire Anthem](https://wildfiregaming.com/wildfires/wildfire-anthem/), [Barley's](https://wildfiregaming.com/barleys/) — addresses and dining hours
