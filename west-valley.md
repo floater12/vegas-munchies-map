@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "West Valley / Station Casinos pairing"
-description: "Station Casinos' 24-hour late-night cafes at Red Rock, Palace Station, Durango, and Boulder Station, paired with CCB-licensed dispensaries near each property. Dispensary rows last verified 2026-11-12. Late-night cafes re-checked 2026-12-03."
+description: "Station Casinos' 24-hour late-night cafes at Red Rock, Palace Station, Durango, and Boulder Station, paired with CCB-licensed dispensaries near each property. Dispensary rows last verified 2026-11-12. Late-night cafes re-checked 2026-12-10."
 nav_title: "West Valley"
 kicker: "Station Casinos"
 ---
@@ -16,7 +16,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 
 ## Late Night Savings (all four cafes)
 
-**Late Night Savings, as published on the Station program page and the restaurant pages fetched 2026-12-03:**
+**Late Night Savings, as published on the Station program page and the restaurant pages fetched 2026-12-10:**
 
 <article class="listing">
   <h3>Cheeseburger Special, available 24/7</h3>
@@ -93,9 +93,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** Open 24 Hours
   - **Phone published on the same page:** Parties of 10+ 702.797.7525; resort (702) 797-7777
   - **Late-night deal:** Late Night Savings, above
-  - **Checked on 2026-12-03**
+  - **Checked on 2026-12-10**
   
-  **Source:** [Lucky Penny official page](https://redrockresort.com/eat-and-drink/lucky-penny/), fetched 2026-12-03.
+  **Source:** [Lucky Penny official page](https://redrockresort.com/eat-and-drink/lucky-penny/), fetched 2026-12-10.
   
   Closest CCB-licensed store: Nevada Made Marijuana at 7650 W Charleston Blvd, 4.3 miles, about 8 minutes from Red Rock. Its hours and details are on the [Summerlin page](summerlin.md).
   
@@ -117,9 +117,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** 24 hours, 7 days a week. The restaurant page does not list a holiday hours exception
   - **Phone published on the same page:** 702.367.2411
   - **Late-night deal:** Late Night Savings, above
-  - **Checked on 2026-12-03**
+  - **Checked on 2026-12-10**
   
-  **Sources:** [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-03.
+  **Sources:** [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-10.
   
   </details>
 </article>
@@ -139,9 +139,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** Open 24/7; Monday–Friday and Saturday–Sunday late night listed as 11 PM–7 AM. The page does not list a holiday hours exception
   - **Phone published on the same page:** 702.567.7855
   - **Late-night deal:** The George page lists the cheeseburger special at $5.99, available 24/7, plus pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM
-  - **Checked on 2026-12-03**
+  - **Checked on 2026-12-10**
   
-  **Sources:** [The George official page](https://durangoresort.com/eat-and-drink/the-george/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-03.
+  **Sources:** [The George official page](https://durangoresort.com/eat-and-drink/the-george/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-10.
   
   </details>
 </article>
@@ -161,9 +161,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** Open 24 Hours / 7 Days a Week. The restaurant page does not list a holiday hours exception
   - **Phone published on the same page:** 702.432.7777
   - **Late-night deal:** The Game On page lists the cheeseburger special at $5.99, available 24/7, plus pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM
-  - **Checked on 2026-12-03**
+  - **Checked on 2026-12-10**
   
-  **Sources:** [Game On official page](https://boulderstation.com/eat-and-drink/game-on/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-03. The page footer prints 4111 Boulder Highway, Las Vegas, NV 89121.
+  **Sources:** [Game On official page](https://boulderstation.com/eat-and-drink/game-on/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-10. The page footer prints 4111 Boulder Highway, Las Vegas, NV 89121.
   
   </details>
 </article>
@@ -321,7 +321,7 @@ This page is part of a Las Vegas munchies map. It is for adults 21 and older. It
 
 Pick the Station Casinos property closest to you, then use the dispensary list for that property. Drive times are uncongested OSRM driving estimates from the property address named in each section, not a promise about traffic. Re-check hours and the CCB list before you go. Do not consume cannabis at a cafe, in a casino, in a parking lot, or in a car.
 
-Henderson's two Station-family 24-hour cafes (Sunset Station and Wildfire Boulder) are on the [Henderson page](henderson.md). The shops closest to Red Rock are on the [Summerlin page](summerlin.md). Palace Station's other close shops are on the [Strip-adjacent](strip-adjacent.md) and [Downtown / Fremont](downtown-fremont.md) pages.
+Henderson's Station-family 24-hour cafe, The Brass Fork at Sunset Station, is on the [Henderson page](henderson.md). The shops closest to Red Rock are on the [Summerlin page](summerlin.md). Palace Station's other close shops are on the [Strip-adjacent](strip-adjacent.md) and [Downtown / Fremont](downtown-fremont.md) pages.
 
 No CCB-licensed consumption lounge appears near these four properties on the list fetched 2026-11-12 (marked current as of 2026-10-02).
 
@@ -345,7 +345,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 - **NWC West at 9030 W Flamingo Rd.** On the CCB list; its official page returned no readable hours today. The older Nevada Wellness Center at 3200 S Valley View Blvd is also still on the CCB list, but an unofficial report says it has moved to NWC West; no official page confirmed that, so neither is listed.
 - **Curaleaf at 2320 Western Ave**, next to Palace Station. On the CCB list, but no official hours were fetched (see the [Strip-adjacent page](strip-adjacent.md)).
 - **Jardin (2900 E Desert Inn Rd) and Nevada Made Marijuana (3915 E Charleston Blvd)**, the other close stores to Boulder Station. Their official pages did not return hours today.
-- **Late Night Savings prices at Wild Grill and Barley's.** Covered, with the hours conflicts, on the [Henderson page](henderson.md) and the [under-$10 deals page](late-night-deals-under-10.md).
+- **Late Night Savings prices at Wild Grill and Barley's.** Covered, with their posted dining hours (all ending by 11 PM on 2026-12-10), on the [Henderson page](henderson.md) and the [under-$10 deals page](late-night-deals-under-10.md).
 - **Station's Seventy Six taverns.** No late-night dining page was fetched for them. Santa Fe Station's Brass Fork is on the [North Las Vegas / Northwest page](north-las-vegas-northwest.md).
 - **Any CCB-licensed consumption lounge near these properties.** None are on the list.
 - **Tribal or unlicensed shops.** Not on the CCB list, so not listed.
@@ -354,8 +354,8 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 ## Sources checked this day
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-12; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use status, delivery flags
-- [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/), [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), [The George](https://durangoresort.com/eat-and-drink/the-george/), and [Game On](https://boulderstation.com/eat-and-drink/game-on/) — hours, phones, and Late Night Savings items fetched 2026-12-03. All four pages list all five items, including the $5.99 cheeseburger. Those restaurant pages do not list a holiday hours exception
-- [Station Casinos property map](https://www.stationcasinos.com/property-map/) — fetched 2026-11-12. The George and Game On addresses used above come from those restaurant-page footers on 2026-12-03
+- [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/), [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), [The George](https://durangoresort.com/eat-and-drink/the-george/), and [Game On](https://boulderstation.com/eat-and-drink/game-on/) — hours, phones, and Late Night Savings items fetched 2026-12-10. All four pages list all five items, including the $5.99 cheeseburger. Those restaurant pages do not list a holiday hours exception
+- [Station Casinos property map](https://www.stationcasinos.com/property-map/) — fetched 2026-11-12. The George and Game On addresses used above come from those restaurant-page footers on 2026-12-10
 - [Thrive Get in Touch](https://thrivenevada.com/get-in-touch/) — West Sahara hours, address, phone
 - [Silver Sage Wellness contact page](https://www.sswlv.com/contact/) — hours, address, phone
 - [Mint Cannabis Rainbow](https://mintdeals.com/rainbow-lv/) — hours, address, phone

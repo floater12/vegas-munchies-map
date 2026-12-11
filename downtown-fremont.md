@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "Downtown / Fremont pairing"
-description: "The closest CCB-licensed dispensaries to downtown Las Vegas and the Fremont Street Experience. No current official late-night food prices were found on Fremont itself on 2026-11-12. Nearby late-night food re-checked 2026-12-03."
+description: "The closest CCB-licensed dispensaries to downtown Las Vegas and the Fremont Street Experience, plus Market Street Cafe at the California Hotel, open 24 hours. Late-night food re-checked 2026-12-10."
 nav_title: "Downtown"
 kicker: "Fremont"
 ---
@@ -10,7 +10,7 @@ kicker: "Fremont"
 
 **Last verified:** 2026-11-12 (America/Los_Angeles, PST)
 
-The closest CCB-licensed dispensaries to downtown Las Vegas and the Fremont Street Experience, with a plain note that no current official late-night food prices were found on Fremont itself today.
+The closest CCB-licensed dispensaries to downtown Las Vegas and the Fremont Street Experience, plus Market Street Cafe at the California Hotel, which lists 24-hour hours on its official page and is 0.4 miles by car from 200 Fremont St.
 
 Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 
@@ -212,7 +212,27 @@ Canna Starz at 631 S Las Vegas Blvd is on Las Vegas Boulevard, but it is downtow
 
 ## Late-night food near downtown / Fremont
 
-The closest official late-night options measured from 200 Fremont St today are off the Fremont corridor:
+The closest official late-night option on this page, measured from 200 Fremont St today, is Market Street Cafe at the California Hotel. The other two are off the Fremont corridor:
+
+<article class="listing">
+  <h3>Market Street Cafe at the California Hotel &amp; Casino</h3>
+  <p class="listing-type"><span class="badge badge-food">Food</span></p>
+  <p class="listing-hours">Daily, 24 Hours</p>
+  <p class="listing-where">0.4 miles, about 2 minutes · 12 East Ogden Avenue</p>
+  <details class="sources" markdown="1">
+  <summary>Details &amp; sources</summary>
+  
+  - **Address:** California Hotel & Casino, 12 East Ogden Avenue, Las Vegas, NV 89101, as published in the footer of the California Hotel's official site
+  - **Hours, as published:** Daily, 24 Hours. The cafe page says "To-Go Orders are not available at Market Street Cafe." It does not list a holiday hours exception
+  - **Phone published on the cafe page:** (702) 385-1222
+  - **Food prices:** no late-night special is published. The cafe's one featured offer, its oxtail soup, is listed "From $24.99," so it is not a late-night deal and is not on the under-$10 page
+  - **Drive from 200 Fremont St:** 0.4 miles, about 2 minutes (U.S. Census Bureau Geocoder and OSRM driving, run 2026-12-10)
+  - **Checked on 2026-12-10**
+  
+  **Sources:** [Market Street Cafe](https://thecal.boydgaming.com/dine/market-street-cafe) and the [oxtail soup offer](https://thecal.boydgaming.com/explore/offers/market-street-cafe-oxtail-soup-ca), both fetched 2026-12-10.
+  
+  </details>
+</article>
 
 <article class="listing">
   <h3>The Brass Fork at Palace Station</h3>
@@ -227,9 +247,9 @@ The closest official late-night options measured from 200 Fremont St today are o
   - **Hours, as published:** 24 hours, 7 days a week. The restaurant page does not list a holiday hours exception
   - **Late-night deal:** Station Casinos' Late Night Savings, with a Boarding Pass, dine-in only. Official items and terms are on the [under-$10 deals page](late-night-deals-under-10.md)
   - **Drive from 200 Fremont St:** 4.1 miles, about 8 minutes
-  - **Checked on 2026-12-03**
+  - **Checked on 2026-12-10**
   
-  **Sources:** [The Brass Fork official page](https://palacestation.com/eat-and-drink/the-brass-fork/) and [Station Casinos Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-03.
+  **Sources:** [The Brass Fork official page](https://palacestation.com/eat-and-drink/the-brass-fork/) and [Station Casinos Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-10.
   
   </details>
 </article>
@@ -246,9 +266,9 @@ The closest official late-night options measured from 200 Fremont St today are o
   - **Hours, as published:** Monday–Wednesday, 7am–2am, last seating 1:15am; Thursday–Sunday, open 24 hours
   - **Food prices:** none listed — the homepage fetched today does not publish current entrée prices, and it does not post separate holiday hours
   - **Drive from 200 Fremont St:** 3.7 miles, about 10 minutes
-  - **Checked on 2026-12-03**
+  - **Checked on 2026-12-10**
   
-  **Source:** [Peppermill official homepage](https://www.peppermilllasvegas.com/), fetched 2026-12-03.
+  **Source:** [Peppermill official homepage](https://www.peppermilllasvegas.com/), fetched 2026-12-10.
   
   PUB 365's official $8.99 late-night steak and eggs, starting at 10 PM, is farther south (4.6 miles / about 12 minutes from 200 Fremont St) and is listed on the [Strip-adjacent](strip-adjacent.md) and [under-$10](late-night-deals-under-10.md) pages.
   
@@ -272,7 +292,7 @@ No CCB-licensed consumption lounge sits in this downtown cluster on the list fet
 
 Every store below is on the [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) fetched 2026-11-12 (the Board marks that list "Current as of 10/02/2026"). Addresses, license numbers, adult-use status, and the delivery flag come from that list. Hours are included only when the store's own official page was fetched today. Distances are driving routes from 200 Fremont St, Las Vegas, NV 89101, using the U.S. Census Bureau Geocoder (Public_AR_Current) and OSRM driving, run 2026-11-12.
 
-No current official late-night food prices for a restaurant on or immediately on Fremont Street were successfully fetched today. Older El Cortez and Binion's menus that turned up in search were stale or undated and were dropped. See "Dropped."
+Market Street Cafe at the California Hotel publishes 24-hour hours on its official page (fetched 2026-12-10) but no late-night special price. No current official late-night food prices for a restaurant on Fremont Street itself were found. Older El Cortez and Binion's menus that turned up in search were stale or undated and were dropped. See "Dropped."
 
 ## Legal basics (short)
 
@@ -298,6 +318,8 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 - **Google Maps distances, traffic-adjusted times, and walking times.** Not used.
 
 ## Sources checked this day
+
+- [Market Street Cafe](https://thecal.boydgaming.com/dine/market-street-cafe) and the [oxtail soup offer](https://thecal.boydgaming.com/explore/offers/market-street-cafe-oxtail-soup-ca) — 24-hour hours, phone, no-to-go note, oxtail soup "From $24.99," California Hotel address in the site footer, fetched 2026-12-10; drive time from the U.S. Census Bureau Geocoder and OSRM, run 2026-12-10
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-12; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use status, delivery flags; confirmation that tribal establishments are omitted; confirmation that no listed store has a Fremont Street address
 - [NRS Chapter 678B](https://www.leg.state.nv.us/NRS/NRS-678B.html) — NRS 678B.250 (1,500-foot nonrestricted-gaming setback and how it is measured)
