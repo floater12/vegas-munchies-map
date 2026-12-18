@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "West Valley / Station Casinos pairing"
-description: "Station Casinos' 24-hour late-night cafes at Red Rock, Palace Station, Durango, and Boulder Station, paired with CCB-licensed dispensaries near each property. Dispensary rows last verified 2026-11-12. Late-night cafes re-checked 2026-12-10."
+description: "Station Casinos' 24-hour late-night cafes at Red Rock, Palace Station, Durango, and Boulder Station, paired with CCB-licensed dispensaries near each property. Dispensary rows last verified 2026-11-12. Late-night cafes re-checked 2026-12-17."
 nav_title: "West Valley"
 kicker: "Station Casinos"
 ---
@@ -16,7 +16,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 
 ## Late Night Savings (all four cafes)
 
-**Late Night Savings, as published on the Station program page and the restaurant pages fetched 2026-12-10:**
+**Late Night Savings, as published on the Station program page and the restaurant pages fetched 2026-12-17:**
 
 <article class="listing">
   <h3>Cheeseburger Special, available 24/7</h3>
@@ -93,9 +93,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** Open 24 Hours
   - **Phone published on the same page:** Parties of 10+ 702.797.7525; resort (702) 797-7777
   - **Late-night deal:** Late Night Savings, above
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
-  **Source:** [Lucky Penny official page](https://redrockresort.com/eat-and-drink/lucky-penny/), fetched 2026-12-10.
+  **Source:** [Lucky Penny official page](https://redrockresort.com/eat-and-drink/lucky-penny/), fetched 2026-12-17.
   
   Closest CCB-licensed store: Nevada Made Marijuana at 7650 W Charleston Blvd, 4.3 miles, about 8 minutes from Red Rock. Its hours and details are on the [Summerlin page](summerlin.md).
   
@@ -117,9 +117,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** 24 hours, 7 days a week. The restaurant page does not list a holiday hours exception
   - **Phone published on the same page:** 702.367.2411
   - **Late-night deal:** Late Night Savings, above
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
-  **Sources:** [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-10.
+  **Sources:** [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-17.
   
   </details>
 </article>
@@ -139,9 +139,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** Open 24/7; Monday–Friday and Saturday–Sunday late night listed as 11 PM–7 AM. The page does not list a holiday hours exception
   - **Phone published on the same page:** 702.567.7855
   - **Late-night deal:** The George page lists the cheeseburger special at $5.99, available 24/7, plus pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
-  **Sources:** [The George official page](https://durangoresort.com/eat-and-drink/the-george/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-10.
+  **Sources:** [The George official page](https://durangoresort.com/eat-and-drink/the-george/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-17.
   
   </details>
 </article>
@@ -161,9 +161,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** Open 24 Hours / 7 Days a Week. The restaurant page does not list a holiday hours exception
   - **Phone published on the same page:** 702.432.7777
   - **Late-night deal:** The Game On page lists the cheeseburger special at $5.99, available 24/7, plus pancakes $3.99, Deuces Wild $4.99, steak and eggs $9.99, and biscuits and gravy $4.99, each 11 PM–6 AM
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
-  **Sources:** [Game On official page](https://boulderstation.com/eat-and-drink/game-on/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-10. The page footer prints 4111 Boulder Highway, Las Vegas, NV 89121.
+  **Sources:** [Game On official page](https://boulderstation.com/eat-and-drink/game-on/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-17. The page footer prints 4111 Boulder Highway, Las Vegas, NV 89121.
   
   </details>
 </article>
@@ -354,7 +354,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 ## Sources checked this day
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-12; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use status, delivery flags
-- [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/), [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), [The George](https://durangoresort.com/eat-and-drink/the-george/), and [Game On](https://boulderstation.com/eat-and-drink/game-on/) — hours, phones, and Late Night Savings items fetched 2026-12-10. All four pages list all five items, including the $5.99 cheeseburger. Those restaurant pages do not list a holiday hours exception
+- [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/), [The Brass Fork at Palace Station](https://palacestation.com/eat-and-drink/the-brass-fork/), [The George](https://durangoresort.com/eat-and-drink/the-george/), and [Game On](https://boulderstation.com/eat-and-drink/game-on/) — hours, phones, and Late Night Savings items fetched 2026-12-17. All four pages list all five items, including the $5.99 cheeseburger. Those restaurant pages do not list a holiday hours exception
 - [Station Casinos property map](https://www.stationcasinos.com/property-map/) — fetched 2026-11-12. The George and Game On addresses used above come from those restaurant-page footers on 2026-12-10
 - [Thrive Get in Touch](https://thrivenevada.com/get-in-touch/) — West Sahara hours, address, phone
 - [Silver Sage Wellness contact page](https://www.sswlv.com/contact/) — hours, address, phone

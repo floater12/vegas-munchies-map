@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "Strip-adjacent pairing"
-description: "The closest CCB-licensed dispensaries and consumption lounges to the Las Vegas Strip, paired with official late-night food just off the casino corridor. Dispensary rows last verified 2026-11-12. Late-night food re-checked 2026-12-10."
+description: "The closest CCB-licensed dispensaries and consumption lounges to the Las Vegas Strip, paired with official late-night food just off the casino corridor. Dispensary rows last verified 2026-11-12. Late-night food re-checked 2026-12-17."
 nav_title: "The Strip"
 kicker: "Off the boulevard"
 ---
@@ -243,11 +243,11 @@ A note on Cookies delivery: Cookies' Flamingo page says the shop does not offer 
   - **Late-night deal, as published:** "late-night steak & eggs special Starting at 10PM $8.99"
   - **Drive from 3600 S Las Vegas Blvd:** 1.7 miles, about 4 minutes
   - **Phone published on the same page:** (702) 944-5084
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   The official page does not say whether tax or gratuity is included, and it does not state a closing time for the special other than the restaurant's own hours above. This listing uses only the $8.99 starting-at-10 PM line from that page.
   
-  **Source:** [PUB 365 page on tuscanylv.com](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/), fetched 2026-12-10.
+  **Source:** [PUB 365 page on tuscanylv.com](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/), fetched 2026-12-17.
   
   A separate pub365lv.com hours list fetched the same day disagrees (it posts Monday–Friday 12:00 PM–2:00 AM and Saturday–Sunday 10:00 AM–2:00 AM). Those conflicting hours were not used. See "Dropped."
   
@@ -266,11 +266,11 @@ A note on Cookies delivery: Cookies' Flamingo page says the shop does not offer 
   - **Hours, as published:** Monday–Wednesday, 7am–2am, last seating 1:15am; Thursday–Sunday, open 24 hours
   - **Phone published on the same page:** 702.735.4177
   - **Drive from 3600 S Las Vegas Blvd:** 2.0 miles, about 6 minutes
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   The homepage fetched today lists Reverse Happy Hour as drinks and half-off select appetizers: Monday–Thursday 11pm–2am, and Friday, Saturday, and Sunday nights 12am–3am. It does not publish current entrée prices, and it does not post separate holiday hours, so no food price is listed here.
   
-  **Source:** [Peppermill official homepage](https://www.peppermilllasvegas.com/), fetched 2026-12-10.
+  **Source:** [Peppermill official homepage](https://www.peppermilllasvegas.com/), fetched 2026-12-17.
   
   </details>
 </article>
@@ -290,9 +290,9 @@ A note on Cookies delivery: Cookies' Flamingo page says the shop does not offer 
   - **Hours, as published:** 24 hours, 7 days a week. The restaurant page does not list a holiday hours exception
   - **Late-night deal:** Station Casinos' Late Night Savings, with a Boarding Pass, dine-in only. See the [under-$10 deals page](late-night-deals-under-10.md) for the official item list and terms
   - **Drive from 3600 S Las Vegas Blvd:** 3.8 miles, about 8 minutes
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
-  **Sources:** [The Brass Fork official page](https://palacestation.com/eat-and-drink/the-brass-fork/) and [Station Casinos Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-10.
+  **Sources:** [The Brass Fork official page](https://palacestation.com/eat-and-drink/the-brass-fork/) and [Station Casinos Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-17.
   
   </details>
 </article>

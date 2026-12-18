@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "North Las Vegas / Northwest pairing"
-description: "CCB-licensed dispensaries in North Las Vegas and the northwest valley (Centennial Hills, Decatur, Craig Road, Centennial Parkway), paired with the three official 24-hour casino kitchens found up north today: The Brass Fork at Santa Fe Station, Victory's Cafe at Cannery, and Render Modern Kitchen at Aliante. Dispensary rows last verified 2026-11-12. The three casino kitchens were re-checked 2026-12-10."
+description: "CCB-licensed dispensaries in North Las Vegas and the northwest valley (Centennial Hills, Decatur, Craig Road, Centennial Parkway), paired with the three official 24-hour casino kitchens found up north today: The Brass Fork at Santa Fe Station, Victory's Cafe at Cannery, and Render Modern Kitchen at Aliante. Dispensary rows last verified 2026-11-12. The three casino kitchens were re-checked 2026-12-17."
 nav_title: "North Las Vegas"
 kicker: "Northwest"
 ---
@@ -35,9 +35,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
     - Steak & Eggs $9.99, 11 PM – 6 AM every day
     - Biscuits & Gravy $4.99, 11 PM – 6 AM every day
   - **Terms, as published:** "Prices valid with Boarding Pass, dine in only. Tax and gratuity not included. Not valid on holidays or special events. Management reserves all rights."
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
 
-  **Sources:** [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-10.
+  **Sources:** [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-17.
 
   </details>
 </article>
@@ -58,9 +58,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Late-night deal, as published:** "Graveyard Greats & Late-Night Eats." The cafe page says "Available Daily 9:00pm - 6:00am." The offer page lists Steak & Eggs – $12.99 and All-You-Can-Eat Pancakes – $5.99, and says "Dine in only. Management reserves all rights." The $5.99 pancakes are also on the [under-$10 deals page](late-night-deals-under-10.md)
   - **All Day Deals, as published:** Cheeseburger & Fries – $5.99; The 2x2 Classic – $7.99 (2 eggs, 2 sausages or bacon, crispy hash browns, toast); Southwest Sunrise Bowl – $9.99; Chicken Enchiladas – $9.99. "Dine in only. Management reserves all rights." The offer page says "No matter when hunger hits" and does not print a time window
   - **Phone published on the same page:** 702-507-5700 (casino)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
 
-  **Sources:** [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn), the [Graveyard Greats & Late-Night Eats offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn), and the [All Day Deals offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-all-day-deals-cn), all fetched 2026-12-10.
+  **Sources:** [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn), the [Graveyard Greats & Late-Night Eats offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn), and the [All Day Deals offer](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-all-day-deals-cn), all fetched 2026-12-17.
 
   </details>
 </article>
@@ -76,12 +76,12 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   <summary>Details &amp; sources</summary>
 
   - **Address:** 7300 North Aliante Parkway, North Las Vegas, NV 89084, as published on this page on 2026-11-12. The page also places it "Near the Aliante Parkway Entrance"
-  - **Hours, as published:** Daily, 24 Hours, re-checked 2026-12-10
-  - **Late-night deal:** none published on the page fetched 2026-12-10, so no prices are listed
+  - **Hours, as published:** Daily, 24 Hours, re-checked 2026-12-17
+  - **Late-night deal:** none published on the page fetched 2026-12-17, so no prices are listed
   - **Phone published on the same page:** 702-692-7777 (casino), from the 2026-11-12 fetch
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
 
-  **Source:** [Render Modern Kitchen](https://aliante.boydgaming.com/dine/render-modern-kitchen-al), hours re-checked 2026-12-10.
+  **Source:** [Render Modern Kitchen](https://aliante.boydgaming.com/dine/render-modern-kitchen-al), hours re-checked 2026-12-17.
 
   </details>
 </article>
@@ -365,9 +365,9 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 ## Sources checked this day
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-12; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use designation, delivery flags; confirmation that tribal establishments are omitted and that no lounge is in this area
-- [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/) — hours, late-night menu hours, address, phone, Late Night Savings list and terms, no holiday hours exception on the page, fetched 2026-12-10
+- [The Brass Fork at Santa Fe Station](https://santafestation.com/eat-and-drink/the-brass-fork/) — hours, late-night menu hours, address, phone, Late Night Savings list and terms, no holiday hours exception on the page, fetched 2026-12-17
 - [Santa Fe Station Quick Eats](https://santafestation.com/eat-and-drink/quick-eats/) and [Keglers Grill](https://santafestation.com/eat-and-drink/keglers-grill/) — hours, fetched 2026-12-10
-- [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and [Graveyard Greats & Late-Night Eats](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn) — hours, late-night menu hours, graveyard offer available daily 9:00pm–6:00am, prices, dine-in term, address, fetched 2026-12-10
+- [Victory's Cafe](https://cannery.boydgaming.com/dine/victorys-cafe-cn) and [Graveyard Greats & Late-Night Eats](https://cannery.boydgaming.com/explore/offers/2026-victoryscafe-late-night-cn) — hours, late-night menu hours, graveyard offer available daily 9:00pm–6:00am, prices, dine-in term, address, fetched 2026-12-17
 - [Cannery Sports Bar & Grill](https://cannery.boydgaming.com/dine/cannery-sports-barandgrill-cn) — hours
 - [Render Modern Kitchen](https://aliante.boydgaming.com/dine/render-modern-kitchen-al) and [Aliante Dine](https://aliante.boydgaming.com/dine) — hours, address, restaurant list
 - [Jerry's Nugget Dine](https://www.jerrysnugget.com/dine.html) and [Wildfire Rancho](https://wildfiregaming.com/wildfires/wildfire-rancho/) — checked; not listed (see Dropped)

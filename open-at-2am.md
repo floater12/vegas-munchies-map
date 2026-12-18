@@ -1,14 +1,14 @@
 ---
 layout: area
 title: "Open at 2 AM"
-description: "Every late-night food spot and CCB-licensed dispensary on this directory whose official hours say it is open 24 hours or past 2 AM, grouped by area. Food rows re-checked 2026-12-10. Dispensary and lounge hours last verified 2026-11-12; every license re-checked on the CCB list 2026-12-10."
+description: "Every late-night food spot and CCB-licensed dispensary on this directory whose official hours say it is open 24 hours or past 2 AM, grouped by area. Food rows re-checked 2026-12-17. Dispensary and lounge hours last verified 2026-11-12; every license re-checked on the CCB list 2026-12-10."
 nav_title: "Open at 2 AM"
 header_role: topic
 ---
 
 # Open at 2 AM
 
-**Last verified:** late-night food rows 2026-12-10; dispensary and lounge hours 2026-11-12; licenses re-checked on the CCB list 2026-12-10 (America/Los_Angeles, PST)
+**Last verified:** late-night food rows 2026-12-17; dispensary and lounge hours 2026-11-12; licenses re-checked on the CCB list 2026-12-10 (America/Los_Angeles, PST)
 
 Every late-night food spot and CCB-licensed dispensary on this directory whose official hours say it is open 24 hours or past 2 AM, grouped by area.
 
@@ -27,7 +27,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** South Point
   - **Hours, as published:** Daily, 24 hours (Christmas Dec 24–25 are 11am–10pm)
   - **Source:** [Coronado Cafe](https://southpointcasino.com/dining/coronado-cafe)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -43,7 +43,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** Strip-adjacent
   - **Hours, as published:** Thursday–Sunday, open 24 hours (Monday–Wednesday, 7am–2am, last seating at 1:15am). The homepage does not post separate holiday hours
   - **Source:** [Peppermill](https://www.peppermilllasvegas.com/)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -59,7 +59,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** West Valley (Palace Station, near the Strip and Downtown)
   - **Hours, as published:** 24 hours, 7 days a week. The restaurant page does not list a holiday hours exception
   - **Source:** [The Brass Fork](https://palacestation.com/eat-and-drink/the-brass-fork/)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -75,7 +75,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** West Valley (Red Rock)
   - **Hours, as published:** Open 24 Hours. The Lucky Penny page lists open 24 hours and does not list a holiday exception
   - **Source:** [Lucky Penny](https://redrockresort.com/eat-and-drink/lucky-penny/)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -91,7 +91,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** West Valley (Durango)
   - **Hours, as published:** Open 24/7; late night listed as 11 PM–7 AM. The page now lists all five Late Night Savings items, including the $5.99 cheeseburger. The page does not list a holiday hours exception
   - **Source:** [The George](https://durangoresort.com/eat-and-drink/the-george/)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -107,7 +107,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** West Valley (Boulder Station)
   - **Hours, as published:** Open 24 Hours / 7 Days a Week. The restaurant page does not list a holiday hours exception. The Game On page lists all five Late Night Savings items, including the $5.99 cheeseburger
   - **Source:** [Game On](https://boulderstation.com/eat-and-drink/game-on/)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -123,7 +123,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** Henderson
   - **Hours, as published:** 24 Hours, limited menu served during select times. The page also lists a Christmas special on Friday, December 25, 11 AM–10 PM
   - **Source:** [The Brass Fork](https://sunsetstation.com/eat-and-drink/the-brass-fork/)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -139,7 +139,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** Downtown / Fremont
   - **Hours, as published:** Daily, 24 Hours. The cafe page says to-go orders are not available. It does not list a holiday hours exception
   - **Source:** [Market Street Cafe](https://thecal.boydgaming.com/dine/market-street-cafe)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -157,7 +157,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Hours, as published:** 24 hours, 7 days a week. The cafe page also says dine-in and take-out are available, and lists a Christmas menu, a 3-course dinner on December 25, 11 am–9 pm, for $36.99
   - **Late-night deal:** the Late Night Menu Specials card linked from the cafe page lists four plates at $5.99 with a Rampart Rewards card ($11.99 without), served nightly from midnight to 5 AM. A separate Late Night Menu says it is available 11 PM–5 AM. Details are on the [under-$10 deals page](late-night-deals-under-10.md)
   - **Source:** [Earl Grey Cafe](https://theresortatsummerlin.com/las-vegas-restaurants/casual-dining/earl-grey-cafe/), the [Late Night Menu Specials card](https://theresortatsummerlin.com/wp-content/uploads/2026/08/6443_Updated-Earl-Grey-Cafe-Late-NIght-Menu_8.5x11.pdf), and the [Late Night Menu](https://theresortatsummerlin.com/wp-content/uploads/2026/09/407635-Earl-Grey-Cafe-Late-Night-Cards.pdf)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -165,15 +165,15 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
 <article class="listing">
   <h3>Distill</h3>
   <p class="listing-type"><span class="badge badge-food">Food</span></p>
-  <p class="listing-hours">"All Locations Are Open 24/7!"</p>
+  <p class="listing-hours">"Las Vegas Locations Are Open 24/7!"</p>
   <p class="listing-where">10820 W. Charleston Boulevard</p>
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
   - **Area:** Summerlin
-  - **Hours, as published:** "All Locations Are Open 24/7!"
+  - **Hours, as published:** "Las Vegas Locations Are Open 24/7!"
   - **Source:** [Distill locations](https://www.distillbar.com/locations)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -192,7 +192,7 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Area:** Strip-adjacent
   - **Hours, as published:** Monday–Wednesday, 12:00 PM–2:00 AM; Thursday–Friday, 12:00 PM–3:00 AM; Saturday, 9:45 AM–3:00 AM; Sunday, 9:45 AM–2:00 AM. "late-night steak & eggs special Starting at 10PM $8.99"
   - **Source:** [PUB 365](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/)
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
   </details>
 </article>
@@ -500,7 +500,7 @@ This page is part of a Las Vegas munchies map. It is for adults 21 and older. It
 
 ## How to use this page
 
-Food rows below carry the hours from each business's own official page on 2026-12-10. Dispensary and lounge rows still carry the hours published on 2026-11-12. "Open 24 hours" means the page says so. "Until 3:00 AM" or "until 2:00 AM" means the page gives a closing time; a place that closes at 2:00 AM is not open at 2:00 AM, so those are listed separately. Hours change, and holiday hours can differ. Coronado Cafe lists shorter hours on Christmas, Dec 24 and 25. Sunset Station lists a Christmas special on December 25, 11 AM–10 PM. Re-check the official page before you go. Every dispensary and lounge license number on this page is on the active list linked from the [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) page fetched 2026-12-10 (marked "Current as of 12/01/2026"), and every address and license number is on that area's page.
+Food rows below carry the hours from each business's own official page on 2026-12-17. Dispensary and lounge rows still carry the hours published on 2026-11-12. "Open 24 hours" means the page says so. "Until 3:00 AM" or "until 2:00 AM" means the page gives a closing time; a place that closes at 2:00 AM is not open at 2:00 AM, so those are listed separately. Hours change, and holiday hours can differ. Coronado Cafe lists shorter hours on Christmas, Dec 24 and 25. Sunset Station lists a Christmas special on December 25, 11 AM–10 PM. Re-check the official page before you go. Every dispensary and lounge license number on this page is on the active list linked from the [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) page fetched 2026-12-10 (marked "Current as of 12/01/2026"), and every address and license number is on that area's page.
 
 Do not consume cannabis at a restaurant, in a casino, in a hotel, in a parking lot, or in a car. A 24-hour drive-thru or curbside window is for buying, not for using.
 
@@ -531,7 +531,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 
 ## Sources checked this day
 
-Food sources above were fetched 2026-12-10. Dispensary and lounge hours sources were fetched 2026-11-12. Also: [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/), fetched 2026-12-10 (current as of 12/01/2026), [CCB Laws & Regulations](https://ccb.nv.gov/laws-regulations/), and [NRS Chapter 678D](https://www.leg.state.nv.us/NRS/NRS-678D.html). The per-area pages list the addresses, license numbers, and drive times for every row.
+Food sources above were fetched 2026-12-17. Dispensary and lounge hours sources were fetched 2026-11-12. Also: [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/), fetched 2026-12-10 (current as of 12/01/2026), [CCB Laws & Regulations](https://ccb.nv.gov/laws-regulations/), and [NRS Chapter 678D](https://www.leg.state.nv.us/NRS/NRS-678D.html). The per-area pages list the addresses, license numbers, and drive times for every row.
 
 ## Disclosure
 

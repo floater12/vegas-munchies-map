@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "Henderson / Green Valley pairing"
-description: "CCB-licensed dispensaries in and around Henderson, paired with the official 24-hour late-night cafe found in Henderson today: The Brass Fork at Sunset Station. Dispensary rows last verified 2026-11-12. Late-night food re-checked 2026-12-10."
+description: "CCB-licensed dispensaries in and around Henderson, paired with the official 24-hour late-night cafe found in Henderson today: The Brass Fork at Sunset Station. Dispensary rows last verified 2026-11-12. Late-night food re-checked 2026-12-17."
 nav_title: "Henderson"
 kicker: "Henderson / Green Valley"
 ---
@@ -185,9 +185,9 @@ A note on Wallflower delivery: Wallflower's own Henderson page says delivery run
   - **Hours, as published:** "24 Hours Limited Menu Served During Select Times"; the page also says "Join us 24 hours a day, 7 days a week!" The page also lists a Christmas special on Friday, December 25, 11 AM–10 PM
   - **Late-night deal:** Station Casinos' Late Night Savings, below
   - **Phone published on the same page:** 702-547-7802
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
-  **Sources:** [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-10. Address also on the [Station Casinos property map](https://www.stationcasinos.com/property-map/), fetched 2026-11-12.
+  **Sources:** [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/), fetched 2026-12-17. Address also on the [Station Casinos property map](https://www.stationcasinos.com/property-map/), fetched 2026-11-12.
   
   </details>
 </article>
@@ -199,7 +199,7 @@ A note on Wallflower delivery: Wallflower's own Henderson page says delivery run
   <details class="sources" markdown="1">
   <summary>Details &amp; sources</summary>
   
-  **Late Night Savings, as published on the Brass Fork at Sunset Station page fetched 2026-12-10:**
+  **Late Night Savings, as published on the Brass Fork at Sunset Station page fetched 2026-12-17:**
   
   - Cheeseburger Special $5.99, available 24/7
   - Pancakes $3.99, 11 PM–6 AM every day
@@ -244,7 +244,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 - **Wild Grill Boulder at Wildfire Boulder (2000 S Boulder Hwy).** Removed as a late-night cafe on 2026-12-10. Its official page now lists dining 8am–9pm; it had said dining was open 24/7. The page still reprints the Late Night Savings list, but those 11 PM–6 AM plates do not fit the posted dining hours.
 - **Wildfire Sunset, Wildfire Lake Mead, and The Greens Gaming & Dining.** Their official pages list dining 7am–10pm (Sunset), 8am–9pm (Lake Mead), and 8am–8pm (The Greens), which does not fit the 11 PM–6 AM Late Night Savings window the program page applies to "all Wild Grill locations." Not listed as late-night food.
 - **Wildfire Anthem.** Its official page lists dining 10:30am–7:30pm. Not listed.
-- **Barley's Casino & Brewing Company cafe.** The property page and the cafe page fetched 2026-12-10 both list Monday–Thursday 8 AM–9 PM, Friday 8 AM–11 PM, Saturday 7 AM–11 PM, and Sunday 7 AM–9 PM. It closes by 11 PM, so it is not listed as a late-night stop.
+- **Barley's Casino & Brewing Company cafe.** The property page and the cafe page fetched 2026-12-17 both list Monday–Thursday 8 AM–9 PM, Friday 8 AM–11 PM, Saturday 7 AM–11 PM, and Sunday 7 AM–9 PM. It closes by 11 PM, so it is not listed as a late-night stop.
 - **Nevada Made Marijuana's "Henderson Dispensary."** Its site names Saint Rose Pkwy and Seven Hills, but none of the four Nevada Made addresses on the CCB list could be matched to that description from an official source today. Not listed.
 - **Any CCB-licensed consumption lounge in Henderson.** None are on the list.
 - **Tribal or unlicensed shops.** Not on the CCB list, so not listed.
@@ -259,10 +259,10 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 - [Green Dispensary Henderson](https://greennv.com/locations/henderson) — hours, address, phone
 - [Wallflower Henderson](https://wallflower-house.com/location/henderson/) and [Wallflower locations](https://wallflower-house.com/locations/) — hours, address, phone, delivery note
 - [RISE Henderson](https://risecannabis.com/dispensaries/nevada/henderson/) and [RISE Henderson Boulder](https://risecannabis.com/dispensaries/nevada/henderson-boulder/) — hours, addresses, phones
-- [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/) — hours, address, phone, Late Night Savings list and terms, Christmas special on December 25, fetched 2026-12-10
+- [The Brass Fork at Sunset Station](https://sunsetstation.com/eat-and-drink/the-brass-fork/) — hours, address, phone, Late Night Savings list and terms, Christmas special on December 25, fetched 2026-12-17
 - [Sunset Station eat and drink](https://sunsetstation.com/eat-and-drink/) and [Green Valley Ranch eat and drink](https://greenvalleyranch.com/eat-and-drink/) — restaurant lists
 - [Station Casinos property map](https://www.stationcasinos.com/property-map/) — Sunset Station and Green Valley Ranch addresses
-- [Wildfire Boulder](https://wildfiregaming.com/wildfires/wildfire-boulder/), [Wildfire Sunset](https://wildfiregaming.com/wildfires/wildfire-sunset/), [Wildfire Lake Mead](https://wildfiregaming.com/wildfires/wildfire-lake-mead/), [The Greens](https://wildfiregaming.com/the-greens/), [Wildfire Anthem](https://wildfiregaming.com/wildfires/wildfire-anthem/), [Barley's](https://wildfiregaming.com/barleys/) — addresses and dining hours, fetched 2026-12-10
+- [Wildfire Boulder](https://wildfiregaming.com/wildfires/wildfire-boulder/), [Wildfire Sunset](https://wildfiregaming.com/wildfires/wildfire-sunset/), [Wildfire Lake Mead](https://wildfiregaming.com/wildfires/wildfire-lake-mead/), [The Greens](https://wildfiregaming.com/the-greens/), [Wildfire Anthem](https://wildfiregaming.com/wildfires/wildfire-anthem/), [Barley's](https://wildfiregaming.com/barleys/) — addresses and dining hours, fetched 2026-12-17
 - [Wildfire Late Night Savings](https://wildfiregaming.com/dining-promotions/late-night-savings/) — program terms
 - [CCB Laws & Regulations](https://ccb.nv.gov/laws-regulations/) and [NRS Chapter 678D](https://www.leg.state.nv.us/NRS/NRS-678D.html) — legal box
 - U.S. Census Bureau Geocoder, Public_AR_Current, run 2026-11-12, and OpenStreetMap Nominatim for the one unmatched address noted above

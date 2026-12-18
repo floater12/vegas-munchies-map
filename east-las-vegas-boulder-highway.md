@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "East Las Vegas / Boulder Highway pairing"
-description: "CCB-licensed dispensaries on the east side of Las Vegas (Boulder Highway, East Desert Inn, East Charleston, North Nellis, and Stephanie Street), paired with the two official 24-hour casino kitchens found on Boulder Highway today: Game On at Boulder Station, and Denny's and PT's Express at Arizona Charlie's Boulder. Dispensary rows last verified 2026-11-13. Late-night food re-checked 2026-12-10."
+description: "CCB-licensed dispensaries on the east side of Las Vegas (Boulder Highway, East Desert Inn, East Charleston, North Nellis, and Stephanie Street), paired with the two official 24-hour casino kitchens found on Boulder Highway today: Game On at Boulder Station, and Denny's and PT's Express at Arizona Charlie's Boulder. Dispensary rows last verified 2026-11-13. Late-night food re-checked 2026-12-17."
 nav_title: "East Las Vegas"
 kicker: "East side / Boulder Highway"
 ---
@@ -28,16 +28,16 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Address:** 4111 Boulder Highway, Las Vegas, NV 89121, printed in the Game On page footer
   - **Hours, as published:** "Open 24 Hours / 7 Days a Week"; the page also says "Game On is now open 24 hours serving all-American breakfast, lunch and dinner options." The restaurant page does not list a holiday hours exception
   - **Phone published on the same page:** 702.432.7777
-  - **Late-night deal, as published on the Game On page fetched 2026-12-10:**
+  - **Late-night deal, as published on the Game On page fetched 2026-12-17:**
     - Cheeseburger Special $5.99, available 24/7
     - Pancakes $3.99, 11 PM – 6 AM every day
     - Deuces Wild $4.99, 11 PM – 6 AM every day
     - Steak & Eggs $9.99, 11 PM – 6 AM every day
     - Biscuits & Gravy $4.99, 11 PM – 6 AM every day
   - **Terms, as published:** "Prices valid with Boarding Pass, dine in only. Tax and gratuity not included. Not valid on holidays or special events. Management reserves all rights."
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
-  **Sources:** [Game On at Boulder Station](https://boulderstation.com/eat-and-drink/game-on/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-10.
+  **Sources:** [Game On at Boulder Station](https://boulderstation.com/eat-and-drink/game-on/) and [Station Late Night Savings](https://stationcasinos.com/sc-dining-promotions/late-night-savings/), both fetched 2026-12-17.
   
   </details>
 </article>
@@ -54,9 +54,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Address:** 4575 Boulder Highway, Las Vegas, Nevada 89121, as published on Arizona Charlie's Boulder restaurants page
   - **Hours, as published:** Denny's "OPEN DAILY • 24 HOURS"; PT's Express "OPEN DAILY • 24 HOURS"
   - **Late-night deal:** the property's Denny's Steak and Eggs offer page lists "STEAK AND EGGS • $9.99." That page shows no time window or other terms in its text, so none are listed here.
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
   
-  **Sources:** [Arizona Charlie's Boulder restaurants](https://arizonacharliesboulder.com/restaurants) and [Denny's Steak and Eggs offer](https://arizonacharliesboulder.com/special-offers/denny-s-steak-and-eggs), both fetched 2026-12-10.
+  **Sources:** [Arizona Charlie's Boulder restaurants](https://arizonacharliesboulder.com/restaurants) and [Denny's Steak and Eggs offer](https://arizonacharliesboulder.com/special-offers/denny-s-steak-and-eggs), both fetched 2026-12-17.
   
   </details>
 </article>
@@ -206,7 +206,7 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 ## Sources checked this day
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-13; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use designation, delivery flags; confirmation that no lounge is on the east side
-- [Game On at Boulder Station](https://boulderstation.com/eat-and-drink/game-on/) — hours, phone, all five Late Night Savings items and terms, and no holiday hours exception on the restaurant page, fetched 2026-12-10
+- [Game On at Boulder Station](https://boulderstation.com/eat-and-drink/game-on/) — hours, phone, all five Late Night Savings items and terms, and no holiday hours exception on the restaurant page, fetched 2026-12-17
 - [Arizona Charlie's Boulder restaurants](https://arizonacharliesboulder.com/restaurants) — Denny's, PT's Express, and Dunkin' hours; address
 - [Denny's Steak and Eggs offer, Arizona Charlie's Boulder](https://arizonacharliesboulder.com/special-offers/denny-s-steak-and-eggs) — $9.99 price
 - [Sam's Town dining](https://samstownlv.boydgaming.com/dine) and [Roberto's Taco Shop locations](https://robertostacoshop.com/locations/) — checked; not listed (see Dropped)

@@ -1,7 +1,7 @@
 ---
 layout: area
 title: "Near UNLV / Maryland Parkway pairing"
-description: "CCB-licensed dispensaries and the one licensed consumption lounge closest to UNLV, along Maryland Parkway and Paradise Road, paired with three official late-night kitchens a few minutes west of campus: Pizza Forte at Virgin Hotels Las Vegas (24/7), The Village Pub & Café at Ellis Island (24/7), and PUB 365 at Tuscany (open until 2 AM or 3 AM). Dispensary rows last verified 2026-11-14. Late-night food re-checked 2026-12-10."
+description: "CCB-licensed dispensaries and the one licensed consumption lounge closest to UNLV, along Maryland Parkway and Paradise Road, paired with three official late-night kitchens a few minutes west of campus: Pizza Forte at Virgin Hotels Las Vegas (24/7), The Village Pub & Café at Ellis Island (24/7), and PUB 365 at Tuscany (open until 2 AM or 3 AM). Dispensary rows last verified 2026-11-14. Late-night food re-checked 2026-12-17."
 nav_title: "Near UNLV"
 kicker: "Maryland Parkway"
 ---
@@ -31,9 +31,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Phone published on the same page:** 702-693-5000 (the hotel's number)
   - **Drive from UNLV:** 1.7 miles, about 4 minutes
   - **Late-night deal:** none published on the page fetched today, so no price is listed
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
 
-  **Source:** [Pizza Forte, Virgin Hotels Las Vegas](https://virginhotelslv.com/dine-and-drink/pizza-forte/), fetched 2026-12-10. The page still says "OPEN 24/7" and breakfast hours of 6am–11am, and it does not list a price or a holiday hours change.
+  **Source:** [Pizza Forte, Virgin Hotels Las Vegas](https://virginhotelslv.com/dine-and-drink/pizza-forte/), fetched 2026-12-17. The page still says "OPEN 24/7" and breakfast hours of 6am–11am, and it does not list a price or a holiday hours change.
 
   </details>
 </article>
@@ -52,9 +52,9 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Late-night deal, as published:** "our famous $9.99 Filet-Cut Top Sirloin Steak special—redeem this offer with your 'Play $5, Get $2' coupon, available on the kiosk when you play $5 with your Passport Players Club card." The page says it is not on the menu; ask your server or bartender
   - **Phones published on the same page:** hotel 702-794-0888; casino 702-733-8901
   - **Drive from UNLV:** 2.1 miles, about 5 minutes
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
 
-  **Source:** [The Village Pub & Café, Ellis Island](https://www.ellisislandcasino.com/the-village-pub), fetched 2026-12-10. The $9.99 steak special and 24-hour hours are unchanged. The page does not post separate holiday hours. It now also lists a Christmas Eve and Christmas Day prime rib dinner at the Village Pub & Cafe, $29.99, December 24 and 25, 11am–11pm.
+  **Source:** [The Village Pub & Café, Ellis Island](https://www.ellisislandcasino.com/the-village-pub), fetched 2026-12-17. The $9.99 steak special and 24-hour hours are unchanged. The page does not post separate holiday hours. It now also lists a Christmas Eve and Christmas Day prime rib dinner at the Village Pub & Cafe, $29.99, December 24 and 25, 11am–11pm.
 
   </details>
 </article>
@@ -73,11 +73,11 @@ Adults 21+. No smoking in public, casinos, or cars. Not legal advice.
   - **Late-night deal, as published:** "late-night steak & eggs special Starting at 10PM $8.99"
   - **Phone published on the same page:** (702) 944-5084
   - **Drive from UNLV:** 1.7 miles, about 4 minutes
-  - **Checked on 2026-12-10**
+  - **Checked on 2026-12-17**
 
   The page does not say whether tax or gratuity is included. This listing uses only the $8.99 starting-at-10 PM line.
 
-  **Source:** [PUB 365 at Tuscany](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/), fetched 2026-12-10. Also on the [Strip-adjacent page](strip-adjacent.md).
+  **Source:** [PUB 365 at Tuscany](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/), fetched 2026-12-17. Also on the [Strip-adjacent page](strip-adjacent.md).
 
   </details>
 </article>
@@ -257,11 +257,11 @@ Full wording, with citations, is on the [hub page](index.md). The short version,
 
 - [CCB List of Licensees](https://ccb.nv.gov/list-of-licensees/) — fetched 2026-11-14; marked "Current as of 10/02/2026"; names, addresses, license numbers, adult-use designation, delivery flags; SOCIETY lounge listing
 - [UNLV homepage](https://www.unlv.edu/) — 4505 S. Maryland Pkwy., Las Vegas, NV 89154
-- [Pizza Forte, Virgin Hotels Las Vegas](https://virginhotelslv.com/dine-and-drink/pizza-forte/) — 24/7 hours, breakfast hours, address, phone, fetched 2026-12-10
+- [Pizza Forte, Virgin Hotels Las Vegas](https://virginhotelslv.com/dine-and-drink/pizza-forte/) — 24/7 hours, breakfast hours, address, phone, fetched 2026-12-17
 - [The Kitchen](https://virginhotelslv.com/dine-and-drink/the-kitchen/) and [Sip Sip Wok](https://virginhotelslv.com/dine-and-drink/sip-sip-wok/) at Virgin Hotels — hours checked; not listed (see Dropped)
-- [The Village Pub & Café, Ellis Island](https://www.ellisislandcasino.com/the-village-pub) — 24-hour hours, $9.99 steak special and coupon terms, addresses, phones, fetched 2026-12-10
+- [The Village Pub & Café, Ellis Island](https://www.ellisislandcasino.com/the-village-pub) — 24-hour hours, $9.99 steak special and coupon terms, addresses, phones, fetched 2026-12-17
 - [Ellis Island dining](https://www.ellisislandcasino.com/eat) — other restaurants checked; no hours published
-- [PUB 365 at Tuscany](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/) — address, hours, $8.99 steak-and-eggs special starting at 10 PM, phone, fetched 2026-12-10
+- [PUB 365 at Tuscany](https://www.tuscanylv.com/restaurant/pub-365-craft-beers/) — address, hours, $8.99 steak-and-eggs special starting at 10 PM, phone, fetched 2026-12-17
 - [Pisos FAQ](https://www.pisoslv.com/faq), [Mint Paradise](https://mintdeals.com/paradise-lv/), [Society Elevated Lounge](https://www.thegrovenv.com/society-elevated-lounge/), [The Grove Las Vegas](https://www.thegrovenv.com/las-vegas-menu/), [Beyond/Hello Las Vegas Twain](https://www.beyond-hello.com/nevada-dispensaries/las-vegas-nv-twain/), [Inyo](https://inyolasvegas.com/) — hours, addresses, phones
 - [Jade Cannabis Co](https://jadecannabisco.com/) — fetched; Desert Inn store not listed (see Dropped)
 - [CCB Laws & Regulations](https://ccb.nv.gov/laws-regulations/) and [NRS Chapter 678D](https://www.leg.state.nv.us/NRS/NRS-678D.html) — legal box
